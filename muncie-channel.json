@@ -1,0 +1,2879 @@
+{
+  "channelId": "UCMHROWlWtdLBJTa_XTQiJog",
+  "source": "https://www.youtube.com/playlist?list=UUMHROWlWtdLBJTa_XTQiJog",
+  "total": 384,
+  "counts": {
+    "available": 59,
+    "rate-limited": 3,
+    "pending": 321,
+    "TranscriptsDisabled": 1
+  },
+  "captionCues": 69045,
+  "recordings": [
+    {
+      "youtubeId": "lmfqFxkmQ3s",
+      "title": "Muncie Fire Merit Commission December 10, 2026",
+      "runtime": "20:41",
+      "url": "https://www.youtube.com/watch?v=lmfqFxkmQ3s",
+      "status": "available",
+      "transcript": "transcripts/lmfqFxkmQ3s.json",
+      "summaryFile": "summaries/lmfqFxkmQ3s.json",
+      "cues": 515
+    },
+    {
+      "youtubeId": "AxT4WpizgRE",
+      "title": "Unsafe Building December 10th, 2026",
+      "runtime": "2:20:45",
+      "url": "https://www.youtube.com/watch?v=AxT4WpizgRE",
+      "status": "available",
+      "transcript": "transcripts/AxT4WpizgRE.json",
+      "summaryFile": "summaries/AxT4WpizgRE.json",
+      "cues": 3949
+    },
+    {
+      "youtubeId": "tmppr166yz8",
+      "title": "Muncie Sanitary District December 9th, 2026",
+      "runtime": "16:30",
+      "url": "https://www.youtube.com/watch?v=tmppr166yz8",
+      "status": "available",
+      "transcript": "transcripts/tmppr166yz8.json",
+      "summaryFile": "summaries/tmppr166yz8.json",
+      "cues": 486
+    },
+    {
+      "youtubeId": "7CVmVQZgxCk",
+      "title": "Board Of Works, December 9, 2026",
+      "runtime": "9:21",
+      "url": "https://www.youtube.com/watch?v=7CVmVQZgxCk",
+      "status": "available",
+      "transcript": "transcripts/7CVmVQZgxCk.json",
+      "summaryFile": "summaries/7CVmVQZgxCk.json",
+      "cues": 276
+    },
+    {
+      "youtubeId": "0lK19RtSsxI",
+      "title": "Muncie City Council December 7, 2026",
+      "runtime": "3:24:10",
+      "url": "https://www.youtube.com/watch?v=0lK19RtSsxI",
+      "status": "available",
+      "transcript": "transcripts/0lK19RtSsxI.json",
+      "summaryFile": "summaries/0lK19RtSsxI.json",
+      "cues": 5083
+    },
+    {
+      "youtubeId": "ps_ZM-0sZEM",
+      "title": "Police Merit Commission December 3, 2026",
+      "runtime": "6:00",
+      "url": "https://www.youtube.com/watch?v=ps_ZM-0sZEM",
+      "status": "available",
+      "transcript": "transcripts/ps_ZM-0sZEM.json",
+      "summaryFile": "summaries/ps_ZM-0sZEM.json",
+      "cues": 165
+    },
+    {
+      "youtubeId": "LoixTqkM1KY",
+      "title": "Board of Works December 2, 2026",
+      "runtime": "25:30",
+      "url": "https://www.youtube.com/watch?v=LoixTqkM1KY",
+      "status": "available",
+      "transcript": "transcripts/LoixTqkM1KY.json",
+      "summaryFile": "summaries/LoixTqkM1KY.json",
+      "cues": 736
+    },
+    {
+      "youtubeId": "59PTKL8h6GE",
+      "title": "Muncie Sanitary District November 25th, 2026",
+      "runtime": "14:25",
+      "url": "https://www.youtube.com/watch?v=59PTKL8h6GE",
+      "status": "available",
+      "transcript": "transcripts/59PTKL8h6GE.json",
+      "summaryFile": "summaries/59PTKL8h6GE.json",
+      "cues": 406
+    },
+    {
+      "youtubeId": "YlX0CjoTyqU",
+      "title": "Board of Works November 25, 2026",
+      "runtime": "8:56",
+      "url": "https://www.youtube.com/watch?v=YlX0CjoTyqU",
+      "status": "available",
+      "transcript": "transcripts/YlX0CjoTyqU.json",
+      "summaryFile": "summaries/YlX0CjoTyqU.json",
+      "cues": 274
+    },
+    {
+      "youtubeId": "Po7qopEKgXo",
+      "title": "Muncie Redevelopment Commission November 19, 2026",
+      "runtime": "1:09:11",
+      "url": "https://www.youtube.com/watch?v=Po7qopEKgXo",
+      "status": "available",
+      "transcript": "transcripts/Po7qopEKgXo.json",
+      "summaryFile": "summaries/Po7qopEKgXo.json",
+      "cues": 2012
+    },
+    {
+      "youtubeId": "pUk3ENweKIU",
+      "title": "Police Merit Commission November 19, 2026",
+      "runtime": "7:06",
+      "url": "https://www.youtube.com/watch?v=pUk3ENweKIU",
+      "status": "available",
+      "transcript": "transcripts/pUk3ENweKIU.json",
+      "summaryFile": "summaries/pUk3ENweKIU.json",
+      "cues": 162
+    },
+    {
+      "youtubeId": "AVnekGWziAQ",
+      "title": "Board Of Works, November 18, 2026",
+      "runtime": "22:30",
+      "url": "https://www.youtube.com/watch?v=AVnekGWziAQ",
+      "status": "available",
+      "transcript": "transcripts/AVnekGWziAQ.json",
+      "summaryFile": "summaries/AVnekGWziAQ.json",
+      "cues": 681
+    },
+    {
+      "youtubeId": "HNPT0ojZ5mg",
+      "title": "Muncie Fire Merit Commission November 18, 2026",
+      "runtime": "6:31",
+      "url": "https://www.youtube.com/watch?v=HNPT0ojZ5mg",
+      "status": "available",
+      "transcript": "transcripts/HNPT0ojZ5mg.json",
+      "summaryFile": "summaries/HNPT0ojZ5mg.json",
+      "cues": 194
+    },
+    {
+      "youtubeId": "gNc05SiH_vE",
+      "title": "Parks Board Meeting November 17. 2026",
+      "runtime": "1:10:41",
+      "url": "https://www.youtube.com/watch?v=gNc05SiH_vE",
+      "status": "available",
+      "transcript": "transcripts/gNc05SiH_vE.json",
+      "summaryFile": "summaries/gNc05SiH_vE.json",
+      "cues": 2026
+    },
+    {
+      "youtubeId": "3-A89fSVO0Q",
+      "title": "Special Muncie City Council Meeting, November 16, 2026",
+      "runtime": "3:50:26",
+      "url": "https://www.youtube.com/watch?v=3-A89fSVO0Q",
+      "status": "available",
+      "transcript": "transcripts/3-A89fSVO0Q.json",
+      "summaryFile": "summaries/3-A89fSVO0Q.json",
+      "cues": 5371
+    },
+    {
+      "youtubeId": "OA-pRY4nw_Q",
+      "title": "Unsafe Building November 12, 2026",
+      "runtime": "2:33:10",
+      "url": "https://www.youtube.com/watch?v=OA-pRY4nw_Q",
+      "status": "available",
+      "transcript": "transcripts/OA-pRY4nw_Q.json",
+      "summaryFile": "summaries/OA-pRY4nw_Q.json",
+      "cues": 4504
+    },
+    {
+      "youtubeId": "G2yQsKiRObs",
+      "title": "Muncie Fire Merit Commission November 12, 2026",
+      "runtime": "4:36",
+      "url": "https://www.youtube.com/watch?v=G2yQsKiRObs",
+      "status": "available",
+      "transcript": "transcripts/G2yQsKiRObs.json",
+      "summaryFile": "summaries/G2yQsKiRObs.json",
+      "cues": 129
+    },
+    {
+      "youtubeId": "u1Hbq57QIu4",
+      "title": "Muncie Sanitary District November 12th, 2026",
+      "runtime": "13:56",
+      "url": "https://www.youtube.com/watch?v=u1Hbq57QIu4",
+      "status": "available",
+      "transcript": "transcripts/u1Hbq57QIu4.json",
+      "summaryFile": "summaries/u1Hbq57QIu4.json",
+      "cues": 320
+    },
+    {
+      "youtubeId": "-GuOiqbVDPc",
+      "title": "Board Of Works November 12, 2026",
+      "runtime": "16:50",
+      "url": "https://www.youtube.com/watch?v=-GuOiqbVDPc",
+      "status": "available",
+      "transcript": "transcripts/-GuOiqbVDPc.json",
+      "summaryFile": "summaries/-GuOiqbVDPc.json",
+      "cues": 465
+    },
+    {
+      "youtubeId": "XCa1ZoXc_Jg",
+      "title": "Board Of Works November 4, 2026",
+      "runtime": "11:35",
+      "url": "https://www.youtube.com/watch?v=XCa1ZoXc_Jg",
+      "status": "available",
+      "transcript": "transcripts/XCa1ZoXc_Jg.json",
+      "summaryFile": "summaries/XCa1ZoXc_Jg.json",
+      "cues": 306
+    },
+    {
+      "youtubeId": "Xbk7upBQyQ0",
+      "title": "Muncie City Council, November 2, 2026",
+      "runtime": "1:46:31",
+      "url": "https://www.youtube.com/watch?v=Xbk7upBQyQ0",
+      "status": "available",
+      "transcript": "transcripts/Xbk7upBQyQ0.json",
+      "summaryFile": "summaries/Xbk7upBQyQ0.json",
+      "cues": 2600
+    },
+    {
+      "youtubeId": "7qKMbt7-cgg",
+      "title": "Board Of Works October 28, 2026",
+      "runtime": "8:16",
+      "url": "https://www.youtube.com/watch?v=7qKMbt7-cgg",
+      "status": "available",
+      "transcript": "transcripts/7qKMbt7-cgg.json",
+      "summaryFile": "summaries/7qKMbt7-cgg.json",
+      "cues": 228
+    },
+    {
+      "youtubeId": "oMQrxmjVPGI",
+      "title": "Board of Works October 21, 2026",
+      "runtime": "20:56",
+      "url": "https://www.youtube.com/watch?v=oMQrxmjVPGI",
+      "status": "available",
+      "transcript": "transcripts/oMQrxmjVPGI.json",
+      "summaryFile": "summaries/oMQrxmjVPGI.json",
+      "cues": 617
+    },
+    {
+      "youtubeId": "VgQacz_8mxc",
+      "title": "Parks Board Meeting October 20, 2026",
+      "runtime": "1:01:21",
+      "url": "https://www.youtube.com/watch?v=VgQacz_8mxc",
+      "status": "available",
+      "transcript": "transcripts/VgQacz_8mxc.json",
+      "summaryFile": "summaries/VgQacz_8mxc.json",
+      "cues": 1748
+    },
+    {
+      "youtubeId": "5d4tPLA0SBQ",
+      "title": "Muncie Redevelopment Commission October 15, 2026",
+      "runtime": "46:11",
+      "url": "https://www.youtube.com/watch?v=5d4tPLA0SBQ",
+      "status": "available",
+      "transcript": "transcripts/5d4tPLA0SBQ.json",
+      "summaryFile": "summaries/5d4tPLA0SBQ.json",
+      "cues": 1443
+    },
+    {
+      "youtubeId": "tkbV_PRfIZI",
+      "title": "Board of Works October 14, 2026",
+      "runtime": "19:36",
+      "url": "https://www.youtube.com/watch?v=tkbV_PRfIZI",
+      "status": "available",
+      "transcript": "transcripts/tkbV_PRfIZI.json",
+      "summaryFile": "summaries/tkbV_PRfIZI.json",
+      "cues": 601
+    },
+    {
+      "youtubeId": "VTdvt0JtSDA",
+      "title": "Muncie Sanitary District October 14th, 2026",
+      "runtime": "11:21",
+      "url": "https://www.youtube.com/watch?v=VTdvt0JtSDA",
+      "status": "available",
+      "transcript": "transcripts/VTdvt0JtSDA.json",
+      "summaryFile": "summaries/VTdvt0JtSDA.json",
+      "cues": 346
+    },
+    {
+      "youtubeId": "mGS1hOOXstw",
+      "title": "Muncie Fire Merit Commission October 8, 2026",
+      "runtime": "11:01",
+      "url": "https://www.youtube.com/watch?v=mGS1hOOXstw",
+      "status": "available",
+      "transcript": "transcripts/mGS1hOOXstw.json",
+      "summaryFile": "summaries/mGS1hOOXstw.json",
+      "cues": 334
+    },
+    {
+      "youtubeId": "_tsnIFvSxf4",
+      "title": "Board of Works October 7, 2026",
+      "runtime": "9:21",
+      "url": "https://www.youtube.com/watch?v=_tsnIFvSxf4",
+      "status": "available",
+      "transcript": "transcripts/_tsnIFvSxf4.json",
+      "summaryFile": "summaries/_tsnIFvSxf4.json",
+      "cues": 288
+    },
+    {
+      "youtubeId": "kpNja3PzYJo",
+      "title": "Muncie City Council, October 5, 2026",
+      "runtime": "2:37:15",
+      "url": "https://www.youtube.com/watch?v=kpNja3PzYJo",
+      "status": "available",
+      "transcript": "transcripts/kpNja3PzYJo.json",
+      "summaryFile": "summaries/kpNja3PzYJo.json",
+      "cues": 3269
+    },
+    {
+      "youtubeId": "qRKKS8rkPX8",
+      "title": "Finance Committee Meeting September 30, 2026",
+      "runtime": "1:35:51",
+      "url": "https://www.youtube.com/watch?v=qRKKS8rkPX8",
+      "status": "rate-limited"
+    },
+    {
+      "youtubeId": "1rJNQ60ZITw",
+      "title": "Muncie Sanitary District September 30, 2026",
+      "runtime": "13:15",
+      "url": "https://www.youtube.com/watch?v=1rJNQ60ZITw",
+      "status": "rate-limited"
+    },
+    {
+      "youtubeId": "AhTNATGm_0E",
+      "title": "Board of Works September 30, 2026",
+      "runtime": "8:51",
+      "url": "https://www.youtube.com/watch?v=AhTNATGm_0E",
+      "status": "rate-limited"
+    },
+    {
+      "youtubeId": "DfY9YO3PVLA",
+      "title": "Finance Committee Meeting September 24, 2026",
+      "runtime": "1:41:21",
+      "url": "https://www.youtube.com/watch?v=DfY9YO3PVLA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "C0HU5_rOcdM",
+      "title": "Board of Works September 23, 2026",
+      "runtime": "3:11",
+      "url": "https://www.youtube.com/watch?v=C0HU5_rOcdM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "GH60EgKzkDo",
+      "title": "Finance Committee Meeting September 22, 2026",
+      "runtime": "1:19:26",
+      "url": "https://www.youtube.com/watch?v=GH60EgKzkDo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "vjpoygL9guA",
+      "title": "Police Merit Commission September 17, 2026",
+      "runtime": "20:17",
+      "url": "https://www.youtube.com/watch?v=vjpoygL9guA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "jCUUG96urRk",
+      "title": "Muncie Redevelopment Commission September 17, 2026",
+      "runtime": "23:35",
+      "url": "https://www.youtube.com/watch?v=jCUUG96urRk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "pxYgVC6X9pE",
+      "title": "Muncie Sanitary District September 16, 2026",
+      "runtime": "13:36",
+      "url": "https://www.youtube.com/watch?v=pxYgVC6X9pE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "93iHRcyvfBY",
+      "title": "Board of Works September 16, 2026",
+      "runtime": "7:01",
+      "url": "https://www.youtube.com/watch?v=93iHRcyvfBY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "7IGHqHoUaVo",
+      "title": "Parks Board Meeting September 15, 2026",
+      "runtime": "1:27:51",
+      "url": "https://www.youtube.com/watch?v=7IGHqHoUaVo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "4_xDszuh500",
+      "title": "Muncie City Council September 14, 2026",
+      "runtime": "3:47:55",
+      "url": "https://www.youtube.com/watch?v=4_xDszuh500",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "2hrEhlLIzsg",
+      "title": "Unsafe Building September 10, 2026",
+      "runtime": "2:22:26",
+      "url": "https://www.youtube.com/watch?v=2hrEhlLIzsg",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "751cPYP_Hl4",
+      "title": "Board of Works September 9, 2026",
+      "runtime": "11:46",
+      "url": "https://www.youtube.com/watch?v=751cPYP_Hl4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "rOJWtmxouaU",
+      "title": "Muncie Sanitary District September 2, 2026",
+      "runtime": "23:06",
+      "url": "https://www.youtube.com/watch?v=rOJWtmxouaU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "eZWnI8q5-zM",
+      "title": "Board of Works September 2, 2026",
+      "runtime": "19:31",
+      "url": "https://www.youtube.com/watch?v=eZWnI8q5-zM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "0nXBKa0jwFQ",
+      "title": "Board Of Works, August 26, 2026",
+      "runtime": "10:26",
+      "url": "https://www.youtube.com/watch?v=0nXBKa0jwFQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "n0cx7r3N1Mo",
+      "title": "Muncie Redevelopment Commission August 20, 2026",
+      "runtime": "1:00:46",
+      "url": "https://www.youtube.com/watch?v=n0cx7r3N1Mo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Njtik_ng5Ik",
+      "title": "Police Merit Commission, August 20, 2026",
+      "runtime": "5:31",
+      "url": "https://www.youtube.com/watch?v=Njtik_ng5Ik",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Gwzg2xIFt0k",
+      "title": "Muncie City Council August 20, 2026",
+      "runtime": "7:31",
+      "url": "https://www.youtube.com/watch?v=Gwzg2xIFt0k",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "eabwrNGZ6q4",
+      "title": "Muncie Sanitary District August 19, 2026",
+      "runtime": "11:01",
+      "url": "https://www.youtube.com/watch?v=eabwrNGZ6q4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "rxMHP7mncXk",
+      "title": "Board of Works August 19, 2026",
+      "runtime": "9:51",
+      "url": "https://www.youtube.com/watch?v=rxMHP7mncXk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "iNmLJ8BUJT4",
+      "title": "Parks Board Meeting, August 18, 2026",
+      "runtime": "1:52:16",
+      "url": "https://www.youtube.com/watch?v=iNmLJ8BUJT4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Kdth1JbKKu0",
+      "title": "Board of Works August 12, 2026",
+      "runtime": "4:31",
+      "url": "https://www.youtube.com/watch?v=Kdth1JbKKu0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "eI8FyW3_B8k",
+      "title": "Muncie Sanitary District August 5, 2026",
+      "runtime": "8:46",
+      "url": "https://www.youtube.com/watch?v=eI8FyW3_B8k",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "73wYqgoSJ9k",
+      "title": "Board of Works August 5, 2026",
+      "runtime": "8:01",
+      "url": "https://www.youtube.com/watch?v=73wYqgoSJ9k",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "GFTzrVfcqZ8",
+      "title": "Muncie City Council August 3, 2026",
+      "runtime": "3:06:05",
+      "url": "https://www.youtube.com/watch?v=GFTzrVfcqZ8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "FqW4QhuwfA8",
+      "title": "Muncie Redevelopment Commission July 23, 2026",
+      "runtime": "55:45",
+      "url": "https://www.youtube.com/watch?v=FqW4QhuwfA8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "bq4mne3ZrDE",
+      "title": "Public Services Committee July 22, 2026",
+      "runtime": "41:26",
+      "url": "https://www.youtube.com/watch?v=bq4mne3ZrDE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "TuT9Lu_K7K0",
+      "title": "Board Of Works, July 22, 2026",
+      "runtime": "19:56",
+      "url": "https://www.youtube.com/watch?v=TuT9Lu_K7K0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "2F6ZwVxxNGw",
+      "title": "Muncie Sanitary District July 22, 2026",
+      "runtime": "18:46",
+      "url": "https://www.youtube.com/watch?v=2F6ZwVxxNGw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "uZrjayu_5ZM",
+      "title": "Board of Works July 15, 2026",
+      "runtime": "10:16",
+      "url": "https://www.youtube.com/watch?v=uZrjayu_5ZM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "5oeeJ1uK2po",
+      "title": "Unsafe Building July 9, 2026",
+      "runtime": "1:00:11",
+      "url": "https://www.youtube.com/watch?v=5oeeJ1uK2po",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "FKJNSd0G-dE",
+      "title": "Muncie Fire Merit Commission July 9, 2026",
+      "runtime": "11:11",
+      "url": "https://www.youtube.com/watch?v=FKJNSd0G-dE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "gk7Xvsv1dmE",
+      "title": "Muncie Sanitary District July 8, 2026",
+      "runtime": "8:51",
+      "url": "https://www.youtube.com/watch?v=gk7Xvsv1dmE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "CHaTBpTMfu0",
+      "title": "Board of Works July 8, 2026",
+      "runtime": "10:05",
+      "url": "https://www.youtube.com/watch?v=CHaTBpTMfu0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "MXIKvHp2x9U",
+      "title": "City Council July 6, 2026",
+      "runtime": "4:04:51",
+      "url": "https://www.youtube.com/watch?v=MXIKvHp2x9U",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "DUO5Cym4r84",
+      "title": "Public Services Committee of the Muncie City Council - June 26, 2026",
+      "runtime": "21:16",
+      "url": "https://www.youtube.com/watch?v=DUO5Cym4r84",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "K1RRVEPivTs",
+      "title": "Muncie Sanitary District June 24, 2026",
+      "runtime": "27:06",
+      "url": "https://www.youtube.com/watch?v=K1RRVEPivTs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "4k_bGxVUR2M",
+      "title": "Board Of Works June 24, 2026",
+      "runtime": "5:36",
+      "url": "https://www.youtube.com/watch?v=4k_bGxVUR2M",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Af4b3gIYAfk",
+      "title": "Muncie Redevelopment Commission June 18, 2026",
+      "runtime": "1:24:31",
+      "url": "https://www.youtube.com/watch?v=Af4b3gIYAfk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "tKzUe988Gfw",
+      "title": "Board of Works June 17, 2026",
+      "runtime": "20:16",
+      "url": "https://www.youtube.com/watch?v=tKzUe988Gfw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "BpWVCVuJOgY",
+      "title": "Parks Board Meeting, June 16, 2026",
+      "runtime": "1:01:51",
+      "url": "https://www.youtube.com/watch?v=BpWVCVuJOgY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Tn0lusTDOXc",
+      "title": "Unsafe Building June 11, 2026",
+      "runtime": "2:49:06",
+      "url": "https://www.youtube.com/watch?v=Tn0lusTDOXc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "sk9v9_2S-2U",
+      "title": "Muncie Fire Merit Commission June 11, 2026",
+      "runtime": "7:31",
+      "url": "https://www.youtube.com/watch?v=sk9v9_2S-2U",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "aeOkVYbTXO0",
+      "title": "Muncie Sanitary District June 10, 2026",
+      "runtime": "8:06",
+      "url": "https://www.youtube.com/watch?v=aeOkVYbTXO0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "-eB3AoRQRC8",
+      "title": "Board of Works June 10, 2026",
+      "runtime": "6:56",
+      "url": "https://www.youtube.com/watch?v=-eB3AoRQRC8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "p0rB2kZ_sOE",
+      "title": "Board of Works June 3, 2026",
+      "runtime": "9:26",
+      "url": "https://www.youtube.com/watch?v=p0rB2kZ_sOE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "mxl_QVvK5Lg",
+      "title": "City Council June 1, 2026",
+      "runtime": "2:41:11",
+      "url": "https://www.youtube.com/watch?v=mxl_QVvK5Lg",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "U6mhBvbIX8U",
+      "title": "Muncie Sanitary District May 27, 2026",
+      "runtime": "13:16",
+      "url": "https://www.youtube.com/watch?v=U6mhBvbIX8U",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "d2CC9j10o20",
+      "title": "Board Of Works May 27, 2026",
+      "runtime": "3:36",
+      "url": "https://www.youtube.com/watch?v=d2CC9j10o20",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "vafb9fBaY7U",
+      "title": "Muncie Redevelopment Commission May 21, 2026",
+      "runtime": "46:21",
+      "url": "https://www.youtube.com/watch?v=vafb9fBaY7U",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "3leO0FsP8lc",
+      "title": "Board of Works May 20, 2026",
+      "runtime": "11:00",
+      "url": "https://www.youtube.com/watch?v=3leO0FsP8lc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ZAmfz06k3Jo",
+      "title": "Parks Board Meeting, May 20, 2026",
+      "runtime": "27:21",
+      "url": "https://www.youtube.com/watch?v=ZAmfz06k3Jo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "gyqgOILryh4",
+      "title": "Unsafe Building May 14, 2026",
+      "runtime": "1:52:16",
+      "url": "https://www.youtube.com/watch?v=gyqgOILryh4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "xRhpTWKNMlE",
+      "title": "Muncie Fire Merit Commission May 14, 2026",
+      "runtime": "9:26",
+      "url": "https://www.youtube.com/watch?v=xRhpTWKNMlE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "kf-uDsBGR4Q",
+      "title": "Muncie Sanitary District May 13, 2026",
+      "runtime": "13:01",
+      "url": "https://www.youtube.com/watch?v=kf-uDsBGR4Q",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "XqOtumJSTrM",
+      "title": "Board of Works May 13, 2026",
+      "runtime": "2:16",
+      "url": "https://www.youtube.com/watch?v=XqOtumJSTrM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "g0yNhb6npaI",
+      "title": "Board Of Works May 6, 2026",
+      "runtime": "10:16",
+      "url": "https://www.youtube.com/watch?v=g0yNhb6npaI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "qXvu4jv_KTg",
+      "title": "City Council May 4, 2026",
+      "runtime": "1:03:41",
+      "url": "https://www.youtube.com/watch?v=qXvu4jv_KTg",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "skhP5wHjUBc",
+      "title": "Muncie Sanitary District April 29, 2026",
+      "runtime": "6:01",
+      "url": "https://www.youtube.com/watch?v=skhP5wHjUBc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "a1JH94hXfLE",
+      "title": "Board of Works April 29, 2026",
+      "runtime": "17:26",
+      "url": "https://www.youtube.com/watch?v=a1JH94hXfLE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "TvG-JaUhfIw",
+      "title": "Board Of Works April 22, 2026",
+      "runtime": "13:06",
+      "url": "https://www.youtube.com/watch?v=TvG-JaUhfIw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "30VdJL0lIao",
+      "title": "Parks Board Meeting April 21, 2026",
+      "runtime": "1:02:11",
+      "url": "https://www.youtube.com/watch?v=30VdJL0lIao",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ZahGDLB9ltA",
+      "title": "Muncie Redevelopment Commission April 16, 2026",
+      "runtime": "1:02:38",
+      "url": "https://www.youtube.com/watch?v=ZahGDLB9ltA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Q3FJmhSCK9M",
+      "title": "Muncie Sanitary District April 15, 2026",
+      "runtime": "8:06",
+      "url": "https://www.youtube.com/watch?v=Q3FJmhSCK9M",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "e7SJKiZ7uRM",
+      "title": "Board of Works April 15, 2026",
+      "runtime": "17:51",
+      "url": "https://www.youtube.com/watch?v=e7SJKiZ7uRM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "6wDWJm7vznQ",
+      "title": "Muncie Fire Merit Commission April 9, 2026",
+      "runtime": "21:31",
+      "url": "https://www.youtube.com/watch?v=6wDWJm7vznQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Ks4YgMLCBao",
+      "title": "Unsafe Building April 9, 2026",
+      "runtime": "1:44:06",
+      "url": "https://www.youtube.com/watch?v=Ks4YgMLCBao",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "GdlvF__DFUU",
+      "title": "Board of Works April 8, 2026",
+      "runtime": "2:41",
+      "url": "https://www.youtube.com/watch?v=GdlvF__DFUU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "6B-NymYejvs",
+      "title": "City Council April 6, 2026",
+      "runtime": "53:30",
+      "url": "https://www.youtube.com/watch?v=6B-NymYejvs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "tptXZi6eKPM",
+      "title": "Muncie Sanitary District April 1, 2026",
+      "runtime": "14:41",
+      "url": "https://www.youtube.com/watch?v=tptXZi6eKPM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "72JbCD-M8X4",
+      "title": "Board of Works April 1, 2026",
+      "runtime": "10:21",
+      "url": "https://www.youtube.com/watch?v=72JbCD-M8X4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "m6FRVbl9YxA",
+      "title": "Board Of Works, March 25, 2026",
+      "runtime": "8:16",
+      "url": "https://www.youtube.com/watch?v=m6FRVbl9YxA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "0-aCRuUFfwM",
+      "title": "Muncie Redevelopment Commission March 19, 2026",
+      "runtime": "29:10",
+      "url": "https://www.youtube.com/watch?v=0-aCRuUFfwM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "1Namtvt1JhE",
+      "title": "Muncie Sanitary District March 18, 2026",
+      "runtime": "3:51",
+      "url": "https://www.youtube.com/watch?v=1Namtvt1JhE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "exBuQ7PqcTw",
+      "title": "Board of Works March 18, 2026",
+      "runtime": "14:46",
+      "url": "https://www.youtube.com/watch?v=exBuQ7PqcTw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "_WvsgUMSHTU",
+      "title": "Parks Board Meeting March 17, 2026",
+      "runtime": "1:43:11",
+      "url": "https://www.youtube.com/watch?v=_WvsgUMSHTU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "sGvdRrd22RQ",
+      "title": "Unsafe Building March 12, 2026",
+      "runtime": "1:37:46",
+      "url": "https://www.youtube.com/watch?v=sGvdRrd22RQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "CVOPlEanKv4",
+      "title": "Muncie Fire Merit Commission March 12, 2026",
+      "runtime": "12:26",
+      "url": "https://www.youtube.com/watch?v=CVOPlEanKv4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "TJl84RmT1KI",
+      "title": "Board of Works March 11, 2026",
+      "runtime": "7:31",
+      "url": "https://www.youtube.com/watch?v=TJl84RmT1KI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "MgFvNVG-Bhs",
+      "title": "State of Our Community",
+      "runtime": "1:21:41",
+      "url": "https://www.youtube.com/watch?v=MgFvNVG-Bhs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "D4K0wqDR2n8",
+      "title": "Board Of Works, March 4, 2026",
+      "runtime": "28:51",
+      "url": "https://www.youtube.com/watch?v=D4K0wqDR2n8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Cz_HDYuOj8I",
+      "title": "state of the city run through",
+      "runtime": "0:56",
+      "url": "https://www.youtube.com/watch?v=Cz_HDYuOj8I",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "6gC4bpG45N4",
+      "title": "Muncie Sanitary District March 4, 2026",
+      "runtime": "14:56",
+      "url": "https://www.youtube.com/watch?v=6gC4bpG45N4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "9eQfCuAxnyQ",
+      "title": "City Council March 2, 2026",
+      "runtime": "2:43:16",
+      "url": "https://www.youtube.com/watch?v=9eQfCuAxnyQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "dCEamcs0OlU",
+      "title": "Muncie Redevelopment Commission February 26, 2026",
+      "runtime": "1:03:21",
+      "url": "https://www.youtube.com/watch?v=dCEamcs0OlU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "2aY2NytEc2o",
+      "title": "Board of Works February 25, 2026",
+      "runtime": "11:36",
+      "url": "https://www.youtube.com/watch?v=2aY2NytEc2o",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "_MLDPcDQ2to",
+      "title": "Muncie Sanitary District February 18, 2026",
+      "runtime": "14:36",
+      "url": "https://www.youtube.com/watch?v=_MLDPcDQ2to",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "jmm33qoKloQ",
+      "title": "Board Of Works February 18, 2026",
+      "runtime": "10:56",
+      "url": "https://www.youtube.com/watch?v=jmm33qoKloQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "wRQVnQPMLp8",
+      "title": "Parks Board Meeting February 17, 2026",
+      "runtime": "50:26",
+      "url": "https://www.youtube.com/watch?v=wRQVnQPMLp8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "NtjkgwYeHFw",
+      "title": "Unsafe Building February 12, 2026",
+      "runtime": "2:05:26",
+      "url": "https://www.youtube.com/watch?v=NtjkgwYeHFw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "6P98KffRHCY",
+      "title": "Board of Works February 11, 2026",
+      "runtime": "18:06",
+      "url": "https://www.youtube.com/watch?v=6P98KffRHCY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "EqkVl1C4bRk",
+      "title": "Muncie Sanitary District February 4, 2026",
+      "runtime": "14:05",
+      "url": "https://www.youtube.com/watch?v=EqkVl1C4bRk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "51xDEzZ_Adc",
+      "title": "Board of Works February 4, 2026",
+      "runtime": "7:36",
+      "url": "https://www.youtube.com/watch?v=51xDEzZ_Adc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "UgKWHuMt6Jc",
+      "title": "City Council February 2, 2026",
+      "runtime": "3:23:19",
+      "url": "https://www.youtube.com/watch?v=UgKWHuMt6Jc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "qPEjM6cldbA",
+      "title": "Board of Works January 28, 2026",
+      "runtime": "4:51",
+      "url": "https://www.youtube.com/watch?v=qPEjM6cldbA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "9HwbVsVHiB0",
+      "title": "Muncie Sanitary Board of Commissioners",
+      "runtime": "6:06",
+      "url": "https://www.youtube.com/watch?v=9HwbVsVHiB0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "eFg-7KGEFmM",
+      "title": "Board of Works January 21, 2026",
+      "runtime": "6:51",
+      "url": "https://www.youtube.com/watch?v=eFg-7KGEFmM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "I95KnylldiU",
+      "title": "Parks Board Meeting January 20, 2026",
+      "runtime": "1:28:21",
+      "url": "https://www.youtube.com/watch?v=I95KnylldiU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "h4ocBSF758A",
+      "title": "Muncie Redevelopment Commission January 15, 2026",
+      "runtime": "50:36",
+      "url": "https://www.youtube.com/watch?v=h4ocBSF758A",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "cgwT5sO9jIw",
+      "title": "Board of Works January 14, 2026",
+      "runtime": "5:21",
+      "url": "https://www.youtube.com/watch?v=cgwT5sO9jIw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Ft4nZW6Eu9A",
+      "title": "Unsafe Building January 8, 2026",
+      "runtime": "1:40:36",
+      "url": "https://www.youtube.com/watch?v=Ft4nZW6Eu9A",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "6gV9gmhtuEY",
+      "title": "Muncie Sanitary District January 7, 2026",
+      "runtime": "18:36",
+      "url": "https://www.youtube.com/watch?v=6gV9gmhtuEY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "xNlvhUap_wo",
+      "title": "Board of Works January 7, 2026",
+      "runtime": "8:06",
+      "url": "https://www.youtube.com/watch?v=xNlvhUap_wo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "4dtx4Ioe0WM",
+      "title": "City Council January 5, 2026",
+      "runtime": "2:07:30",
+      "url": "https://www.youtube.com/watch?v=4dtx4Ioe0WM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "s2qRoebnp4E",
+      "title": "Board of Works December 30, 2025",
+      "runtime": "6:46",
+      "url": "https://www.youtube.com/watch?v=s2qRoebnp4E",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "CKqMsycaRXc",
+      "title": "Board of Works December 23, 2025",
+      "runtime": "4:06",
+      "url": "https://www.youtube.com/watch?v=CKqMsycaRXc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "czN1FBm7ncY",
+      "title": "Muncie Redevelopment Commission December 18, 2025",
+      "runtime": "37:16",
+      "url": "https://www.youtube.com/watch?v=czN1FBm7ncY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "nXSSlrVzAcE",
+      "title": "Board of Works December 17, 2025",
+      "runtime": "10:01",
+      "url": "https://www.youtube.com/watch?v=nXSSlrVzAcE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Jg9IuatSGtQ",
+      "title": "Parks Board Meeting December 16, 2025",
+      "runtime": "1:04:11",
+      "url": "https://www.youtube.com/watch?v=Jg9IuatSGtQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "2Zuh5cB6Fj0",
+      "title": "Unsafe Building December 11, 2025",
+      "runtime": "1:53:51",
+      "url": "https://www.youtube.com/watch?v=2Zuh5cB6Fj0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "WAxv4zhR17Q",
+      "title": "Muncie Sanitary District December 10, 2025",
+      "runtime": "8:06",
+      "url": "https://www.youtube.com/watch?v=WAxv4zhR17Q",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "IKaFlI8HLDI",
+      "title": "Board of Works December 10, 2025",
+      "runtime": "2:36",
+      "url": "https://www.youtube.com/watch?v=IKaFlI8HLDI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "zKtY930IXAw",
+      "title": "Board of Works December 3, 2025",
+      "runtime": "2:36",
+      "url": "https://www.youtube.com/watch?v=zKtY930IXAw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "NWP-3GCi74U",
+      "title": "City Council December 1, 2025",
+      "runtime": "1:10:56",
+      "url": "https://www.youtube.com/watch?v=NWP-3GCi74U",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "hbErqQd2BVw",
+      "title": "Muncie Sanitary District November 26, 2025",
+      "runtime": "21:01",
+      "url": "https://www.youtube.com/watch?v=hbErqQd2BVw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "FcN3fq6Vhvc",
+      "title": "Board of Works November 26, 2025",
+      "runtime": "6:16",
+      "url": "https://www.youtube.com/watch?v=FcN3fq6Vhvc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "bWP8N4eEuWI",
+      "title": "Muncie Redevelopment Commission November 20, 2025",
+      "runtime": "1:12:46",
+      "url": "https://www.youtube.com/watch?v=bWP8N4eEuWI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Qtr7nEirYLQ",
+      "title": "Board of Works November 19, 2025",
+      "runtime": "9:11",
+      "url": "https://www.youtube.com/watch?v=Qtr7nEirYLQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "6s4YJ-BopCk",
+      "title": "Parks Board Meeting November 18, 2025",
+      "runtime": "1:13:56",
+      "url": "https://www.youtube.com/watch?v=6s4YJ-BopCk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Zb6ed1OkleQ",
+      "title": "Unsafe Building November 13, 2025",
+      "runtime": "1:26:51",
+      "url": "https://www.youtube.com/watch?v=Zb6ed1OkleQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "avsOqmAifv8",
+      "title": "Muncie Sanitary District November 12, 2025",
+      "runtime": "8:46",
+      "url": "https://www.youtube.com/watch?v=avsOqmAifv8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "l2w6zdLmJpY",
+      "title": "Board of Sanitary Commissioners Meeting",
+      "runtime": "1:18",
+      "url": "https://www.youtube.com/watch?v=l2w6zdLmJpY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "XXX6ogd5Pro",
+      "title": "Board of Works November 12, 2025",
+      "runtime": "8:01",
+      "url": "https://www.youtube.com/watch?v=XXX6ogd5Pro",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "NikVYLkb5y8",
+      "title": "Board of Works November 5, 2025",
+      "runtime": "7:16",
+      "url": "https://www.youtube.com/watch?v=NikVYLkb5y8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "MxU-7FVaJDA",
+      "title": "City Council November 3, 2025",
+      "runtime": "2:15:59",
+      "url": "https://www.youtube.com/watch?v=MxU-7FVaJDA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "L8GG09Yo3bk",
+      "title": "City Council Public Hearing November 3, 2025",
+      "runtime": "2:16",
+      "url": "https://www.youtube.com/watch?v=L8GG09Yo3bk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "6XDNUx2dVB4",
+      "title": "Muncie Sanitary District October 29, 2025",
+      "runtime": "8:06",
+      "url": "https://www.youtube.com/watch?v=6XDNUx2dVB4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "UlVZrVShg3g",
+      "title": "Board of Works October 29, 2025",
+      "runtime": "4:26",
+      "url": "https://www.youtube.com/watch?v=UlVZrVShg3g",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "2viGLc8kz5I",
+      "title": "Board of Works October 22, 2025",
+      "runtime": "3:16",
+      "url": "https://www.youtube.com/watch?v=2viGLc8kz5I",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "01nGloG6vEA",
+      "title": "Parks Board Meeting October 21, 2025",
+      "runtime": "1:37:36",
+      "url": "https://www.youtube.com/watch?v=01nGloG6vEA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "dGeFiiWlgxM",
+      "title": "City Council October 16, 2025",
+      "runtime": "33:41",
+      "url": "https://www.youtube.com/watch?v=dGeFiiWlgxM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Um35Q2eVDmk",
+      "title": "Muncie Redevelopment Commission October 16, 2025",
+      "runtime": "27:26",
+      "url": "https://www.youtube.com/watch?v=Um35Q2eVDmk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "zXJIz5yJhJs",
+      "title": "Muncie City Council October 16 2025",
+      "runtime": "2:56",
+      "url": "https://www.youtube.com/watch?v=zXJIz5yJhJs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "NIXA8I9r_UA",
+      "title": "Muncie City Council October 16 2025",
+      "runtime": "0:44",
+      "url": "https://www.youtube.com/watch?v=NIXA8I9r_UA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "8pnm2CqcMjU",
+      "title": "New Stream",
+      "runtime": "0:06",
+      "url": "https://www.youtube.com/watch?v=8pnm2CqcMjU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "RrOF04PSg98",
+      "title": "Muncie City Council Continued October 16 2025",
+      "runtime": "0:56",
+      "url": "https://www.youtube.com/watch?v=RrOF04PSg98",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "-ci2ycOTO1Y",
+      "title": "Board of Sanitary Commissioners Meeting",
+      "runtime": "4:10",
+      "url": "https://www.youtube.com/watch?v=-ci2ycOTO1Y",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "eJtNNV-WXtY",
+      "title": "Board of Works October 15, 2025",
+      "runtime": "6:06",
+      "url": "https://www.youtube.com/watch?v=eJtNNV-WXtY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "3DpGApxBU4M",
+      "title": "test stream",
+      "runtime": "0:51",
+      "url": "https://www.youtube.com/watch?v=3DpGApxBU4M",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Fqj5P9WXyjM",
+      "title": "test stream5",
+      "runtime": "0:05",
+      "url": "https://www.youtube.com/watch?v=Fqj5P9WXyjM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "h2_i105iTD0",
+      "title": "Unsafe Housing Authority",
+      "runtime": "2:03:11",
+      "url": "https://www.youtube.com/watch?v=h2_i105iTD0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ZKIfCV3-9tI",
+      "title": "Muncie Fire Merit Commission",
+      "runtime": "3:41",
+      "url": "https://www.youtube.com/watch?v=ZKIfCV3-9tI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "EIjQqzO9ylA",
+      "title": "Muncie City Council October 6th, 2025",
+      "runtime": "2:15:30",
+      "url": "https://www.youtube.com/watch?v=EIjQqzO9ylA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Dt78El9d4hk",
+      "title": "Board of Sanitary Commissioners October 1st, 2025",
+      "runtime": "22:51",
+      "url": "https://www.youtube.com/watch?v=Dt78El9d4hk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "fHyIeOqn-h4",
+      "title": "Board of Sanitary Commissioners October 1st, 2025",
+      "runtime": "6:27",
+      "url": "https://www.youtube.com/watch?v=fHyIeOqn-h4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "bOahIsMgVDw",
+      "title": "Finnane Committee Meeting September 23rd 2025",
+      "runtime": "1:15:11",
+      "url": "https://www.youtube.com/watch?v=bOahIsMgVDw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "5Mg6-kDOJ6k",
+      "title": "Redevelopment Commission Meeting September 18th 2025.",
+      "runtime": "1:33:31",
+      "url": "https://www.youtube.com/watch?v=5Mg6-kDOJ6k",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "8WmBsUzXsr8",
+      "title": "Police Merit Commission Meeting September 18th 2025",
+      "runtime": "6:10",
+      "url": "https://www.youtube.com/watch?v=8WmBsUzXsr8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "NtFVdcYeW_8",
+      "title": "Redevelopment Commission Meeting September 18th 2025",
+      "runtime": "7:36",
+      "url": "https://www.youtube.com/watch?v=NtFVdcYeW_8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "P8JfjA6Br-I",
+      "title": "Sanitary District Meeting September 17th 2025",
+      "runtime": "12:11",
+      "url": "https://www.youtube.com/watch?v=P8JfjA6Br-I",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "GjGx8KOUzA0",
+      "title": "Parks Department Meeting September 16th 2025",
+      "runtime": "3:09:31",
+      "url": "https://www.youtube.com/watch?v=GjGx8KOUzA0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "HebStA0T9c4",
+      "title": "Board of Wotkst Meeting September 17th 2025",
+      "runtime": "7:37",
+      "url": "https://www.youtube.com/watch?v=HebStA0T9c4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "AcjBVMF_dtc",
+      "title": "Human Rights Commission September 15th 2025",
+      "runtime": "25:45",
+      "url": "https://www.youtube.com/watch?v=AcjBVMF_dtc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "exs626PJ32Y",
+      "title": "Board of Works Meeting September 10th 2025",
+      "runtime": "2:51",
+      "url": "https://www.youtube.com/watch?v=exs626PJ32Y",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "u2K8lg-q2NM",
+      "title": "Finance Committee Meeting September 9th 2025",
+      "runtime": "54:25",
+      "url": "https://www.youtube.com/watch?v=u2K8lg-q2NM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Paf2HRw1MhU",
+      "title": "Unsafe Building Hearing September 11th 2025",
+      "runtime": "2:01:51",
+      "url": "https://www.youtube.com/watch?v=Paf2HRw1MhU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "0N60uEBUAz8",
+      "title": "Fire Merit Commission September 11th 2025",
+      "runtime": "16:14",
+      "url": "https://www.youtube.com/watch?v=0N60uEBUAz8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "YbxtA2eEALk",
+      "title": "Finance Committee Meeting September 5th 2025",
+      "runtime": "1:46:24",
+      "url": "https://www.youtube.com/watch?v=YbxtA2eEALk",
+      "status": "available",
+      "transcript": "transcripts/YbxtA2eEALk.json",
+      "summaryFile": "summaries/YbxtA2eEALk.json",
+      "cues": 2857
+    },
+    {
+      "youtubeId": "eXv-sdz9j7g",
+      "title": "City Council Meeting September 8th 2025",
+      "runtime": "2:12:54",
+      "url": "https://www.youtube.com/watch?v=eXv-sdz9j7g",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ULnaxIjiXiM",
+      "title": "Muncie Sanitary September 3rd rdBoard Meeting Board Meting",
+      "runtime": "10:50",
+      "url": "https://www.youtube.com/watch?v=ULnaxIjiXiM",
+      "status": "available",
+      "transcript": "transcripts/ULnaxIjiXiM.json",
+      "summaryFile": "summaries/ULnaxIjiXiM.json",
+      "cues": 267
+    },
+    {
+      "youtubeId": "lriuMoNP0Yw",
+      "title": "Police Merit Commission Meeting September 4th 2025",
+      "runtime": "10:35",
+      "url": "https://www.youtube.com/watch?v=lriuMoNP0Yw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "IVyLWT-p99Y",
+      "title": "Finance Committee Meeting September 3rd 2025",
+      "runtime": "1:13:02",
+      "url": "https://www.youtube.com/watch?v=IVyLWT-p99Y",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "aULPCAp_zuo",
+      "title": "Board of Works Meeting September 3rd 2025",
+      "runtime": "11:59",
+      "url": "https://www.youtube.com/watch?v=aULPCAp_zuo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "2kL6aDXioTs",
+      "title": "Board of Works Meeting September 3rd 2025",
+      "runtime": "2:04",
+      "url": "https://www.youtube.com/watch?v=2kL6aDXioTs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "LhlXiWEcrgU",
+      "title": "Board of Works Meeting August 27th 2025",
+      "runtime": "13:39",
+      "url": "https://www.youtube.com/watch?v=LhlXiWEcrgU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "PtGQd1eRG6w",
+      "title": "Muncie Redevelopment Commission Meeting August 21st 2025",
+      "runtime": "38:13",
+      "url": "https://www.youtube.com/watch?v=PtGQd1eRG6w",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "-rCoCkFHOkw",
+      "title": "Muncie Sanitary District Meeting August 20th 2025",
+      "runtime": "10:46",
+      "url": "https://www.youtube.com/watch?v=-rCoCkFHOkw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ymWLLllFNg0",
+      "title": "Board of Works Meeting August 20th 2025",
+      "runtime": "8:23",
+      "url": "https://www.youtube.com/watch?v=ymWLLllFNg0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "RWNtr-tT_Us",
+      "title": "Parks Department Meeting August 19th 2025",
+      "runtime": "2:29:06",
+      "url": "https://www.youtube.com/watch?v=RWNtr-tT_Us",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "zU8bjyXf7Rs",
+      "title": "Human Rights Commission August 18th 2025",
+      "runtime": "9:44",
+      "url": "https://www.youtube.com/watch?v=zU8bjyXf7Rs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "zVcFxPZku7c",
+      "title": "Unsafe Building Hearing August 14th 2025",
+      "runtime": "1:23:28",
+      "url": "https://www.youtube.com/watch?v=zVcFxPZku7c",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "BsnJpCQfzeU",
+      "title": "Human Rights Commission August 18th 2025",
+      "runtime": "14:25",
+      "url": "https://www.youtube.com/watch?v=BsnJpCQfzeU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "o40NCMfAIvg",
+      "title": "Board of Works Meeting August 13th 2025",
+      "runtime": "50:10",
+      "url": "https://www.youtube.com/watch?v=o40NCMfAIvg",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "NrlBJYaz5-g",
+      "title": "Ethics Commission Meeting August 13th 2025",
+      "runtime": "11:20",
+      "url": "https://www.youtube.com/watch?v=NrlBJYaz5-g",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "pXij4LWJB-M",
+      "title": "Muncie Sanitary District Meeting August 6th 2025",
+      "runtime": "17:15",
+      "url": "https://www.youtube.com/watch?v=pXij4LWJB-M",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "2L7Fk8UY5iE",
+      "title": "Board of Works Meeting August 6th 2025",
+      "runtime": "3:21",
+      "url": "https://www.youtube.com/watch?v=2L7Fk8UY5iE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "mfFz-0QuloY",
+      "title": "City Council Meeting August 4th 2025",
+      "runtime": "1:41:05",
+      "url": "https://www.youtube.com/watch?v=mfFz-0QuloY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "b80gJUy5kWo",
+      "title": "Board of Works Meeting July 30th 2025",
+      "runtime": "9:43",
+      "url": "https://www.youtube.com/watch?v=b80gJUy5kWo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "GvInMrx3aMg",
+      "title": "Land & Traffic Committee Meeting July 23rd 2025",
+      "runtime": "34:50",
+      "url": "https://www.youtube.com/watch?v=GvInMrx3aMg",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "7unQL28yBhA",
+      "title": "Muncie Sanitary District Meeting July 23rd 2025",
+      "runtime": "15:07",
+      "url": "https://www.youtube.com/watch?v=7unQL28yBhA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "vE4GXH_By7s",
+      "title": "Board of Works Meeting July 23rd 2025",
+      "runtime": "6:24",
+      "url": "https://www.youtube.com/watch?v=vE4GXH_By7s",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "4rbVOwybOVQ",
+      "title": "Intro to Impact X",
+      "runtime": "1:54:29",
+      "url": "https://www.youtube.com/watch?v=4rbVOwybOVQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "uWGcwQFDqAw",
+      "title": "Muncie Redevelopment Commission Meeting July 17th 2025",
+      "runtime": "37:50",
+      "url": "https://www.youtube.com/watch?v=uWGcwQFDqAw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "e7GKPuDR7L8",
+      "title": "Board of Works Meeting July 16th 2025",
+      "runtime": "10:17",
+      "url": "https://www.youtube.com/watch?v=e7GKPuDR7L8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "NYb74OpxUiE",
+      "title": "Parks Department Meeting July 15th 2025 Part #2",
+      "runtime": "29:05",
+      "url": "https://www.youtube.com/watch?v=NYb74OpxUiE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "tOa3-KpPOCE",
+      "title": "Parks Department Meeting July 15th 2025 Part #1",
+      "runtime": "33:15",
+      "url": "https://www.youtube.com/watch?v=tOa3-KpPOCE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "sQzA0eiL1ok",
+      "title": "Unsafe Building Hearing July 10th 2025",
+      "runtime": "1:19:08",
+      "url": "https://www.youtube.com/watch?v=sQzA0eiL1ok",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "aI0NMplSEoU",
+      "title": "Muncie Fire Merit Commission July 10th 2025",
+      "runtime": "11:43",
+      "url": "https://www.youtube.com/watch?v=aI0NMplSEoU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "1FtwbnG5LbY",
+      "title": "Ethics Commission Meeting July 9th 2025",
+      "runtime": "18:13",
+      "url": "https://www.youtube.com/watch?v=1FtwbnG5LbY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "GSlz29V9_s4",
+      "title": "Muncie Sanitary District Meeting July 9th 2025",
+      "runtime": "13:49",
+      "url": "https://www.youtube.com/watch?v=GSlz29V9_s4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "7xU9D_BWuDc",
+      "title": "Board of Works Meeting July 9th 2025",
+      "runtime": "6:59",
+      "url": "https://www.youtube.com/watch?v=7xU9D_BWuDc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "n97GJEDTBlQ",
+      "title": "City Council Meeting July 7th 2025",
+      "runtime": "3:14:59",
+      "url": "https://www.youtube.com/watch?v=n97GJEDTBlQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "7ecMsiWSKP8",
+      "title": "Board of Works Meeting July 2nd 2025",
+      "runtime": "6:05",
+      "url": "https://www.youtube.com/watch?v=7ecMsiWSKP8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "tQjMJT99mQk",
+      "title": "Redevelopment Commission Meeting June 26th 2025",
+      "runtime": "1:05:31",
+      "url": "https://www.youtube.com/watch?v=tQjMJT99mQk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "LE6wzqFNmME",
+      "title": "Sanitary District Meeting June 25th 2025",
+      "runtime": "26:34",
+      "url": "https://www.youtube.com/watch?v=LE6wzqFNmME",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "sEB2bHIVIDM",
+      "title": "Board of Works Meeting June 25th 2025",
+      "runtime": "7:48",
+      "url": "https://www.youtube.com/watch?v=sEB2bHIVIDM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "gRNK8ZKJlg0",
+      "title": "Board of Works Meeting June 18th 2025",
+      "runtime": "12:12",
+      "url": "https://www.youtube.com/watch?v=gRNK8ZKJlg0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Hb1qCjZSnUk",
+      "title": "Parks Department Meeting June 17th 2025",
+      "runtime": "1:17:00",
+      "url": "https://www.youtube.com/watch?v=Hb1qCjZSnUk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "FwI6_RWUNO8",
+      "title": "Parks Department Meeting June 17th 2025",
+      "runtime": "29:32",
+      "url": "https://www.youtube.com/watch?v=FwI6_RWUNO8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "9PSuEPC7KzY",
+      "title": "Ethics Commission Meeting June 11th 2025",
+      "runtime": "30:44",
+      "url": "https://www.youtube.com/watch?v=9PSuEPC7KzY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "lut6Rdf8WaM",
+      "title": "Muncie Sanitary District Meeting June 11th 2025",
+      "runtime": "10:45",
+      "url": "https://www.youtube.com/watch?v=lut6Rdf8WaM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "KkGQdtWUp1Y",
+      "title": "Board of Works Meeting June 11th 2024",
+      "runtime": "7:38",
+      "url": "https://www.youtube.com/watch?v=KkGQdtWUp1Y",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "EujHXRiIpP0",
+      "title": "Board of Works Meeting June 6th 2024",
+      "runtime": "11:31",
+      "url": "https://www.youtube.com/watch?v=EujHXRiIpP0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Pgeu84JaVlM",
+      "title": "City Council Meeting June 2nd 2025",
+      "runtime": "34:15",
+      "url": "https://www.youtube.com/watch?v=Pgeu84JaVlM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "5vdFRWI5Moc",
+      "title": "Memorial Day 2025",
+      "runtime": "34:59",
+      "url": "https://www.youtube.com/watch?v=5vdFRWI5Moc",
+      "status": "available",
+      "transcript": "transcripts/5vdFRWI5Moc.json",
+      "summaryFile": "summaries/5vdFRWI5Moc.json",
+      "cues": 524
+    },
+    {
+      "youtubeId": "7cMI-DhM01Y",
+      "title": "State of the City 2025",
+      "runtime": "4:08",
+      "url": "https://www.youtube.com/watch?v=7cMI-DhM01Y",
+      "status": "TranscriptsDisabled"
+    },
+    {
+      "youtubeId": "olqRECdRGck",
+      "title": "Muncie Sanitary District Meeting May 28th 2025",
+      "runtime": "14:02",
+      "url": "https://www.youtube.com/watch?v=olqRECdRGck",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "umn8pNr8UXI",
+      "title": "Board of Works Meeting May 28th 2025",
+      "runtime": "11:58",
+      "url": "https://www.youtube.com/watch?v=umn8pNr8UXI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "TKdayaypvI8",
+      "title": "Board of Works Meeting May 21st 2025",
+      "runtime": "6:05",
+      "url": "https://www.youtube.com/watch?v=TKdayaypvI8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "9SYufiYCSFE",
+      "title": "Parks Department Meeting May 20th 2025",
+      "runtime": "1:41:41",
+      "url": "https://www.youtube.com/watch?v=9SYufiYCSFE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "sSKElV58s1Y",
+      "title": "Muncie Redevelopment Commission Meeting May 15th 2025",
+      "runtime": "1:23:32",
+      "url": "https://www.youtube.com/watch?v=sSKElV58s1Y",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "T10i_OGpAUk",
+      "title": "Ethics Commission Meeting May 14th 2025",
+      "runtime": "21:47",
+      "url": "https://www.youtube.com/watch?v=T10i_OGpAUk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "X2u4vJBXBy8",
+      "title": "Muncie Sanitary District Meeting May 14th 2025",
+      "runtime": "11:29",
+      "url": "https://www.youtube.com/watch?v=X2u4vJBXBy8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ZA1I2iDk8ME",
+      "title": "Board of Works Meeting May 14th 2025",
+      "runtime": "4:39",
+      "url": "https://www.youtube.com/watch?v=ZA1I2iDk8ME",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "AIYEEt0zE8E",
+      "title": "Board of Works Meeting May 7th 2025",
+      "runtime": "34:29",
+      "url": "https://www.youtube.com/watch?v=AIYEEt0zE8E",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "VfeBc_evL_A",
+      "title": "City Council Meeting May 5th 2025",
+      "runtime": "57:13",
+      "url": "https://www.youtube.com/watch?v=VfeBc_evL_A",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "rDdtWtXjeVs",
+      "title": "Muncie Sanitary District Meeting April 30th 2025",
+      "runtime": "10:29",
+      "url": "https://www.youtube.com/watch?v=rDdtWtXjeVs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "xAPuxgPij58",
+      "title": "Board of Works Meeting April 30th 2025",
+      "runtime": "11:04",
+      "url": "https://www.youtube.com/watch?v=xAPuxgPij58",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "3zP20hY6QHU",
+      "title": "Board of Works Meeting April 23rd 2025",
+      "runtime": "8:51",
+      "url": "https://www.youtube.com/watch?v=3zP20hY6QHU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "mogP0nUYwTo",
+      "title": "Muncie Redevelopment Commission Meeting April 17th 2025",
+      "runtime": "35:48",
+      "url": "https://www.youtube.com/watch?v=mogP0nUYwTo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Hhy2P8ejq9I",
+      "title": "Muncie Sanitary District Meeting April 16th 2025",
+      "runtime": "12:21",
+      "url": "https://www.youtube.com/watch?v=Hhy2P8ejq9I",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "GJfky5kunWI",
+      "title": "Board of Works Meeting April 16th 2025",
+      "runtime": "3:28",
+      "url": "https://www.youtube.com/watch?v=GJfky5kunWI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "bDKS-Ko7f4w",
+      "title": "Parks Department Meeting April 15th 2025",
+      "runtime": "2:28:29",
+      "url": "https://www.youtube.com/watch?v=bDKS-Ko7f4w",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "mGEslltDWnI",
+      "title": "Ethics Commission Meeting April 9th 2025",
+      "runtime": "31:54",
+      "url": "https://www.youtube.com/watch?v=mGEslltDWnI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "HlmjB7jjFZE",
+      "title": "Board of Works Meeting April 9th 2025",
+      "runtime": "2:17",
+      "url": "https://www.youtube.com/watch?v=HlmjB7jjFZE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Iyu4iw93lg8",
+      "title": "City Council Meeting April 7th 2025",
+      "runtime": "3:11:45",
+      "url": "https://www.youtube.com/watch?v=Iyu4iw93lg8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "De-EtFTVYjw",
+      "title": "Muncie Sanitary District Meeting April 2nd 2025",
+      "runtime": "12:51",
+      "url": "https://www.youtube.com/watch?v=De-EtFTVYjw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "yo717TWg86I",
+      "title": "Board of Works Meeting April 2nd 2025",
+      "runtime": "8:55",
+      "url": "https://www.youtube.com/watch?v=yo717TWg86I",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "8bQ_2yojHA0",
+      "title": "Board of Works Meeting March 26th 2025",
+      "runtime": "15:05",
+      "url": "https://www.youtube.com/watch?v=8bQ_2yojHA0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ThnZW7sZAzs",
+      "title": "Muncie Redevelopment Commission Meeting March 20th 2025",
+      "runtime": "44:31",
+      "url": "https://www.youtube.com/watch?v=ThnZW7sZAzs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "0m4p7aH4rWs",
+      "title": "Muncie Sanitary District Meeting March 19th 2025",
+      "runtime": "15:30",
+      "url": "https://www.youtube.com/watch?v=0m4p7aH4rWs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "-HilFIX1Taw",
+      "title": "Board of Works Meeting March 19th 2025",
+      "runtime": "10:45",
+      "url": "https://www.youtube.com/watch?v=-HilFIX1Taw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "EuDm_zfVOtA",
+      "title": "Parks Department Meeting March 18th 2025",
+      "runtime": "58:01",
+      "url": "https://www.youtube.com/watch?v=EuDm_zfVOtA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "F9O6fL_X3IQ",
+      "title": "Board of Works Meeting March 12th 2025",
+      "runtime": "8:37",
+      "url": "https://www.youtube.com/watch?v=F9O6fL_X3IQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "X8hVBIwRcYc",
+      "title": "State of the City 2025",
+      "runtime": "1:15:07",
+      "url": "https://www.youtube.com/watch?v=X8hVBIwRcYc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "plKfjxAQCzU",
+      "title": "Muncie Sanitary District Meeting March 5th 2025",
+      "runtime": "27:17",
+      "url": "https://www.youtube.com/watch?v=plKfjxAQCzU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ISzl9NHAD8o",
+      "title": "Board of Works Meeting March 5th 2025",
+      "runtime": "5:14",
+      "url": "https://www.youtube.com/watch?v=ISzl9NHAD8o",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "C_0FRD6oFLQ",
+      "title": "City Council Meeting March 3rd 2025",
+      "runtime": "2:42:35",
+      "url": "https://www.youtube.com/watch?v=C_0FRD6oFLQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "_MsV3owattU",
+      "title": "Ethics Commission Meeting February 26th 2025",
+      "runtime": "1:48:42",
+      "url": "https://www.youtube.com/watch?v=_MsV3owattU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "v770RUT1dus",
+      "title": "Board of Works Meeting February 26th 2025",
+      "runtime": "8:36",
+      "url": "https://www.youtube.com/watch?v=v770RUT1dus",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "QgU7W8-l_iU",
+      "title": "Muncie Redevelopment Commission Meeting February 20th 2025",
+      "runtime": "30:04",
+      "url": "https://www.youtube.com/watch?v=QgU7W8-l_iU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "aIYJrhfA9NQ",
+      "title": "Muncie Sanitary District Meeting February 19th 2025",
+      "runtime": "28:51",
+      "url": "https://www.youtube.com/watch?v=aIYJrhfA9NQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "_rrsCDLSXKY",
+      "title": "Board of Works Meeting February 19th 2025",
+      "runtime": "6:32",
+      "url": "https://www.youtube.com/watch?v=_rrsCDLSXKY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "QZnbcA2OwJI",
+      "title": "Parks Department Meeting February 18th 2025",
+      "runtime": "1:41:06",
+      "url": "https://www.youtube.com/watch?v=QZnbcA2OwJI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "dqT8IBbpey8",
+      "title": "Ethics Committee Meeting February 12th 2025",
+      "runtime": "1:07:04",
+      "url": "https://www.youtube.com/watch?v=dqT8IBbpey8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "zWnIGj_CKvM",
+      "title": "Board of Works Meeting February 12th 2025",
+      "runtime": "13:37",
+      "url": "https://www.youtube.com/watch?v=zWnIGj_CKvM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "chXCxnNyvHA",
+      "title": "Muncie Sanitary District Meeting February 5th 2025",
+      "runtime": "30:18",
+      "url": "https://www.youtube.com/watch?v=chXCxnNyvHA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "bZzEMbwoMnU",
+      "title": "Board of Works Meeting February 5th 2025",
+      "runtime": "8:47",
+      "url": "https://www.youtube.com/watch?v=bZzEMbwoMnU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "c8T6qcuT1Ik",
+      "title": "City Council Meeting February 3rd 2025",
+      "runtime": "1:40:06",
+      "url": "https://www.youtube.com/watch?v=c8T6qcuT1Ik",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "VJx4h6bStxg",
+      "title": "Board of Works Meeting January 29th 2025",
+      "runtime": "4:24",
+      "url": "https://www.youtube.com/watch?v=VJx4h6bStxg",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "E0KY49Gy89M",
+      "title": "Land & Traffic Committee Meeting January 22nd 2025",
+      "runtime": "1:45:58",
+      "url": "https://www.youtube.com/watch?v=E0KY49Gy89M",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "GwQ1RCi-FY8",
+      "title": "Muncie Sanitary District Meeting January 22nd 2025",
+      "runtime": "41:10",
+      "url": "https://www.youtube.com/watch?v=GwQ1RCi-FY8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "qgFS_LGtX_o",
+      "title": "Board of Works Meeting January 22nd 2025",
+      "runtime": "6:10",
+      "url": "https://www.youtube.com/watch?v=qgFS_LGtX_o",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "03udJwNewzA",
+      "title": "Muncie Parks Department Meeting January 21st 2025",
+      "runtime": "1:34:26",
+      "url": "https://www.youtube.com/watch?v=03udJwNewzA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "hBd6vPEjdsY",
+      "title": "Muncie Redevelopment Commission Meeting January 16th 2025",
+      "runtime": "1:37:36",
+      "url": "https://www.youtube.com/watch?v=hBd6vPEjdsY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Kmu88xAR1NE",
+      "title": "Board of Works Meeting January 15th 2025",
+      "runtime": "4:22",
+      "url": "https://www.youtube.com/watch?v=Kmu88xAR1NE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ZeB8jnhw0J0",
+      "title": "Muncie Sanitary District Meeting January 8th 2025",
+      "runtime": "14:05",
+      "url": "https://www.youtube.com/watch?v=ZeB8jnhw0J0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "IpIrigu37cM",
+      "title": "Board of Works Meeting January 8th 2025",
+      "runtime": "17:08",
+      "url": "https://www.youtube.com/watch?v=IpIrigu37cM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "TqWvKkwRev0",
+      "title": "City Council Meeting January 6th 2025",
+      "runtime": "2:00:13",
+      "url": "https://www.youtube.com/watch?v=TqWvKkwRev0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "YnC57GKJZy0",
+      "title": "Board of Works Meeting January 2nd 2025",
+      "runtime": "3:08",
+      "url": "https://www.youtube.com/watch?v=YnC57GKJZy0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "FjtSXNe9sHY",
+      "title": "Muncie Redevelopment Commission Meeting December 19th 2024",
+      "runtime": "47:46",
+      "url": "https://www.youtube.com/watch?v=FjtSXNe9sHY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "23xvNR6DtKs",
+      "title": "Community Development Public Hearing December 18th 2024",
+      "runtime": "13:21",
+      "url": "https://www.youtube.com/watch?v=23xvNR6DtKs",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "uWD1HirJjsI",
+      "title": "Board of Works Meeting December 18th 2024",
+      "runtime": "14:44",
+      "url": "https://www.youtube.com/watch?v=uWD1HirJjsI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "i0aw7elrxDQ",
+      "title": "Parks Department Meeting December 17th 2024",
+      "runtime": "1:02:16",
+      "url": "https://www.youtube.com/watch?v=i0aw7elrxDQ",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "PCSCUlBCSms",
+      "title": "Muncie Sanitary District Meeting December 11th 2024",
+      "runtime": "24:07",
+      "url": "https://www.youtube.com/watch?v=PCSCUlBCSms",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "oZJM9SiSCTo",
+      "title": "Board of Works Meeting December 11th 2024",
+      "runtime": "8:39",
+      "url": "https://www.youtube.com/watch?v=oZJM9SiSCTo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "JGELJOe41sY",
+      "title": "Board of Works Meeting December 4th 2024",
+      "runtime": "5:44",
+      "url": "https://www.youtube.com/watch?v=JGELJOe41sY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "lkEuTnQEObY",
+      "title": "Muncie City Council Meeting December 2nd 2024",
+      "runtime": "1:55:38",
+      "url": "https://www.youtube.com/watch?v=lkEuTnQEObY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "5PCRrq-8EJY",
+      "title": "Muncie Sanitary District Meeting November 27th 2024",
+      "runtime": "18:52",
+      "url": "https://www.youtube.com/watch?v=5PCRrq-8EJY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "BzBKU1cuR7E",
+      "title": "Board of Works Meeting November 27th 2024",
+      "runtime": "5:01",
+      "url": "https://www.youtube.com/watch?v=BzBKU1cuR7E",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "x7LK7K5o5rg",
+      "title": "Muncie Redevelopment Commission Meeting November 21st 2024",
+      "runtime": "46:33",
+      "url": "https://www.youtube.com/watch?v=x7LK7K5o5rg",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "crPjriVjM9A",
+      "title": "Board of Works Meeting November 20th 2024",
+      "runtime": "11:56",
+      "url": "https://www.youtube.com/watch?v=crPjriVjM9A",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Wmr9w4pOFuc",
+      "title": "Muncie Parks Department Meeting November 19th 2024",
+      "runtime": "1:00:11",
+      "url": "https://www.youtube.com/watch?v=Wmr9w4pOFuc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "SG4Gkne1t1c",
+      "title": "Veterans Day Memorial Service 2024",
+      "runtime": "35:22",
+      "url": "https://www.youtube.com/watch?v=SG4Gkne1t1c",
+      "status": "available",
+      "transcript": "transcripts/SG4Gkne1t1c.json",
+      "summaryFile": "summaries/SG4Gkne1t1c.json",
+      "cues": 696
+    },
+    {
+      "youtubeId": "LChPv_xVVmc",
+      "title": "Muncie Sanitary District Meeting November 13th 2024",
+      "runtime": "32:12",
+      "url": "https://www.youtube.com/watch?v=LChPv_xVVmc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "YVs5S9y9Ai4",
+      "title": "Board of Works Meeting November 13th 2024",
+      "runtime": "12:52",
+      "url": "https://www.youtube.com/watch?v=YVs5S9y9Ai4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "JHp4K2IZVX0",
+      "title": "Board of Works Meeting November 6th 2024",
+      "runtime": "6:02",
+      "url": "https://www.youtube.com/watch?v=JHp4K2IZVX0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "LWdDbTwKjLA",
+      "title": "City Council Meeting November 4th 2024",
+      "runtime": "3:14:19",
+      "url": "https://www.youtube.com/watch?v=LWdDbTwKjLA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "-uRDpBeptno",
+      "title": "Muncie Sanitary District Meeting October 30th 2024",
+      "runtime": "22:53",
+      "url": "https://www.youtube.com/watch?v=-uRDpBeptno",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "v-rA0McVjJo",
+      "title": "Board of Works Meeting October 30th 2024",
+      "runtime": "7:52",
+      "url": "https://www.youtube.com/watch?v=v-rA0McVjJo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "ZYjz5uwgtX8",
+      "title": "City Council Special Meeting October 23rd 2024",
+      "runtime": "38:31",
+      "url": "https://www.youtube.com/watch?v=ZYjz5uwgtX8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "9ihFlYXC8mI",
+      "title": "Board of Works Meeting October 23rd 2024",
+      "runtime": "12:09",
+      "url": "https://www.youtube.com/watch?v=9ihFlYXC8mI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "LvbZIWHFEkE",
+      "title": "Muncie Redevelopment Commission Meeting October 17th 2024",
+      "runtime": "54:48",
+      "url": "https://www.youtube.com/watch?v=LvbZIWHFEkE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "WKHgYS0itrA",
+      "title": "Finance Committee Meeting October 16th 2024",
+      "runtime": "30:17",
+      "url": "https://www.youtube.com/watch?v=WKHgYS0itrA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "yILwCH1QWwI",
+      "title": "Muncie Sanitary District Meeting October 16th 2024",
+      "runtime": "21:58",
+      "url": "https://www.youtube.com/watch?v=yILwCH1QWwI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "2l-AWhaJZuc",
+      "title": "Board of Works Meeting October 16th 2024",
+      "runtime": "6:54",
+      "url": "https://www.youtube.com/watch?v=2l-AWhaJZuc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "7MtOjHKjHlM",
+      "title": "Parks Department Meeting October 15th 2024",
+      "runtime": "1:56:57",
+      "url": "https://www.youtube.com/watch?v=7MtOjHKjHlM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "xGSaEuVVpf0",
+      "title": "Board of Works Meeting October 9th 2024",
+      "runtime": "8:52",
+      "url": "https://www.youtube.com/watch?v=xGSaEuVVpf0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "moEN8c9Zw4A",
+      "title": "Muncie City Council Meeting October 7th 2024",
+      "runtime": "2:08:35",
+      "url": "https://www.youtube.com/watch?v=moEN8c9Zw4A",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "MNZv1HibI4o",
+      "title": "Muncie Sanitary District Meeting October 2nd 2024",
+      "runtime": "31:07",
+      "url": "https://www.youtube.com/watch?v=MNZv1HibI4o",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Uxslps-lo0s",
+      "title": "Board of Works Meeting October 2nd 2024",
+      "runtime": "20:25",
+      "url": "https://www.youtube.com/watch?v=Uxslps-lo0s",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "B9niZMZJpdM",
+      "title": "Parks Department Meeting",
+      "runtime": "58:02",
+      "url": "https://www.youtube.com/watch?v=B9niZMZJpdM",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "I92001HxBl8",
+      "title": "State of the City: Dan Ridenour 2023",
+      "runtime": "56:12",
+      "url": "https://www.youtube.com/watch?v=I92001HxBl8",
+      "status": "available",
+      "transcript": "transcripts/I92001HxBl8.json",
+      "summaryFile": "summaries/I92001HxBl8.json",
+      "cues": 1333
+    },
+    {
+      "youtubeId": "KUOsJteugGI",
+      "title": "City Council August 1, 2022",
+      "runtime": "56:26",
+      "url": "https://www.youtube.com/watch?v=KUOsJteugGI",
+      "status": "available",
+      "transcript": "transcripts/KUOsJteugGI.json",
+      "summaryFile": "summaries/KUOsJteugGI.json",
+      "cues": 1642
+    },
+    {
+      "youtubeId": "QL4dU17kJG0",
+      "title": "Board of Works August 3, 2022",
+      "runtime": "17:37",
+      "url": "https://www.youtube.com/watch?v=QL4dU17kJG0",
+      "status": "available",
+      "transcript": "transcripts/QL4dU17kJG0.json",
+      "summaryFile": "summaries/QL4dU17kJG0.json",
+      "cues": 416
+    },
+    {
+      "youtubeId": "SG0MGh2rF4k",
+      "title": "Muncie Sanitary August 10, 2022",
+      "runtime": "34:50",
+      "url": "https://www.youtube.com/watch?v=SG0MGh2rF4k",
+      "status": "available",
+      "transcript": "transcripts/SG0MGh2rF4k.json",
+      "summaryFile": "summaries/SG0MGh2rF4k.json",
+      "cues": 1003
+    },
+    {
+      "youtubeId": "xqCRo04_2jw",
+      "title": "Board of Works August 10, 2022",
+      "runtime": "17:54",
+      "url": "https://www.youtube.com/watch?v=xqCRo04_2jw",
+      "status": "available",
+      "transcript": "transcripts/xqCRo04_2jw.json",
+      "summaryFile": "summaries/xqCRo04_2jw.json",
+      "cues": 472
+    },
+    {
+      "youtubeId": "AndGf96kcpg",
+      "title": "Community Update August 3, 2022",
+      "runtime": "8:48",
+      "url": "https://www.youtube.com/watch?v=AndGf96kcpg",
+      "status": "available",
+      "transcript": "transcripts/AndGf96kcpg.json",
+      "summaryFile": "summaries/AndGf96kcpg.json",
+      "cues": 256
+    },
+    {
+      "youtubeId": "QXDWRqwkaik",
+      "title": "Parks Board August 16, 2022",
+      "runtime": "1:19:00",
+      "url": "https://www.youtube.com/watch?v=QXDWRqwkaik",
+      "status": "available",
+      "transcript": "transcripts/QXDWRqwkaik.json",
+      "summaryFile": "summaries/QXDWRqwkaik.json",
+      "cues": 2271
+    },
+    {
+      "youtubeId": "zI5gfyGJDTs",
+      "title": "Dream with Dan August 18, 2022",
+      "runtime": "55:34",
+      "url": "https://www.youtube.com/watch?v=zI5gfyGJDTs",
+      "status": "available",
+      "transcript": "transcripts/zI5gfyGJDTs.json",
+      "summaryFile": "summaries/zI5gfyGJDTs.json",
+      "cues": 1427
+    },
+    {
+      "youtubeId": "jY8D8073WoM",
+      "title": "Board of Works August 17, 2022",
+      "runtime": "47:17",
+      "url": "https://www.youtube.com/watch?v=jY8D8073WoM",
+      "status": "available",
+      "transcript": "transcripts/jY8D8073WoM.json",
+      "summaryFile": "summaries/jY8D8073WoM.json",
+      "cues": 906
+    },
+    {
+      "youtubeId": "SJ2Fll5h-bk",
+      "title": "Muncie Redevelopment Commission August 18, 2022",
+      "runtime": "54:12",
+      "url": "https://www.youtube.com/watch?v=SJ2Fll5h-bk",
+      "status": "available",
+      "transcript": "transcripts/SJ2Fll5h-bk.json",
+      "summaryFile": "summaries/SJ2Fll5h-bk.json",
+      "cues": 1535
+    },
+    {
+      "youtubeId": "YTQu3mDX-nw",
+      "title": "Community Update August 17, 2022",
+      "runtime": "3:19",
+      "url": "https://www.youtube.com/watch?v=YTQu3mDX-nw",
+      "status": "available",
+      "transcript": "transcripts/YTQu3mDX-nw.json",
+      "summaryFile": "summaries/YTQu3mDX-nw.json",
+      "cues": 81
+    },
+    {
+      "youtubeId": "lTYOlirvqeM",
+      "title": "Board of Works August 31, 2022",
+      "runtime": "10:36",
+      "url": "https://www.youtube.com/watch?v=lTYOlirvqeM",
+      "status": "available",
+      "transcript": "transcripts/lTYOlirvqeM.json",
+      "summaryFile": "summaries/lTYOlirvqeM.json",
+      "cues": 252
+    },
+    {
+      "youtubeId": "2URkhy4GSMI",
+      "title": "Muncie Sanitary August 24, 2022",
+      "runtime": "23:26",
+      "url": "https://www.youtube.com/watch?v=2URkhy4GSMI",
+      "status": "available",
+      "transcript": "transcripts/2URkhy4GSMI.json",
+      "summaryFile": "summaries/2URkhy4GSMI.json",
+      "cues": 716
+    },
+    {
+      "youtubeId": "xg07v890qmw",
+      "title": "Community Update August 24, 2022",
+      "runtime": "8:05",
+      "url": "https://www.youtube.com/watch?v=xg07v890qmw",
+      "status": "available",
+      "transcript": "transcripts/xg07v890qmw.json",
+      "summaryFile": "summaries/xg07v890qmw.json",
+      "cues": 249
+    },
+    {
+      "youtubeId": "mRHFNs27Pk8",
+      "title": "City Council September 12",
+      "runtime": "2:13:38",
+      "url": "https://www.youtube.com/watch?v=mRHFNs27Pk8",
+      "status": "available",
+      "transcript": "transcripts/mRHFNs27Pk8.json",
+      "summaryFile": "summaries/mRHFNs27Pk8.json",
+      "cues": 3523
+    },
+    {
+      "youtubeId": "vOGrxsygPsE",
+      "title": "Parks Board September 20",
+      "runtime": "1:55:48",
+      "url": "https://www.youtube.com/watch?v=vOGrxsygPsE",
+      "status": "available",
+      "transcript": "transcripts/vOGrxsygPsE.json",
+      "summaryFile": "summaries/vOGrxsygPsE.json",
+      "cues": 3451
+    },
+    {
+      "youtubeId": "4Y623ajr52c",
+      "title": "Muncie Sanitary September 7",
+      "runtime": "20:27",
+      "url": "https://www.youtube.com/watch?v=4Y623ajr52c",
+      "status": "available",
+      "transcript": "transcripts/4Y623ajr52c.json",
+      "summaryFile": "summaries/4Y623ajr52c.json",
+      "cues": 617
+    },
+    {
+      "youtubeId": "boN_wmqabKA",
+      "title": "Board of Works September 7",
+      "runtime": "16:30",
+      "url": "https://www.youtube.com/watch?v=boN_wmqabKA",
+      "status": "available",
+      "transcript": "transcripts/boN_wmqabKA.json",
+      "summaryFile": "summaries/boN_wmqabKA.json",
+      "cues": 400
+    },
+    {
+      "youtubeId": "Wya73oNz8XA",
+      "title": "Community Update September 7",
+      "runtime": "4:55",
+      "url": "https://www.youtube.com/watch?v=Wya73oNz8XA",
+      "status": "available",
+      "transcript": "transcripts/Wya73oNz8XA.json",
+      "summaryFile": "summaries/Wya73oNz8XA.json",
+      "cues": 142
+    },
+    {
+      "youtubeId": "XyjQ4Ll1_RI",
+      "title": "Dream with Dan September 15",
+      "runtime": "55:17",
+      "url": "https://www.youtube.com/watch?v=XyjQ4Ll1_RI",
+      "status": "available",
+      "transcript": "transcripts/XyjQ4Ll1_RI.json",
+      "summaryFile": "summaries/XyjQ4Ll1_RI.json",
+      "cues": 1221
+    },
+    {
+      "youtubeId": "ewVusv7WuBo",
+      "title": "Muncie Redevelopment Commission September 15",
+      "runtime": "42:46",
+      "url": "https://www.youtube.com/watch?v=ewVusv7WuBo",
+      "status": "available",
+      "transcript": "transcripts/ewVusv7WuBo.json",
+      "summaryFile": "summaries/ewVusv7WuBo.json",
+      "cues": 1179
+    },
+    {
+      "youtubeId": "CsfdU-W32d8",
+      "title": "Community Update September 14",
+      "runtime": "8:54",
+      "url": "https://www.youtube.com/watch?v=CsfdU-W32d8",
+      "status": "available",
+      "transcript": "transcripts/CsfdU-W32d8.json",
+      "summaryFile": "summaries/CsfdU-W32d8.json",
+      "cues": 270
+    },
+    {
+      "youtubeId": "7gnvquXH4Uk",
+      "title": "Board of Works September 14",
+      "runtime": "11:58",
+      "url": "https://www.youtube.com/watch?v=7gnvquXH4Uk",
+      "status": "available",
+      "transcript": "transcripts/7gnvquXH4Uk.json",
+      "summaryFile": "summaries/7gnvquXH4Uk.json",
+      "cues": 289
+    },
+    {
+      "youtubeId": "uxAd7V5KEyk",
+      "title": "Muncie Sanitary District September 21, 2022",
+      "runtime": "24:44",
+      "url": "https://www.youtube.com/watch?v=uxAd7V5KEyk",
+      "status": "available",
+      "transcript": "transcripts/uxAd7V5KEyk.json",
+      "summaryFile": "summaries/uxAd7V5KEyk.json",
+      "cues": 693
+    },
+    {
+      "youtubeId": "jscTiibclKY",
+      "title": "Board of Works September 21, 2022",
+      "runtime": "28:15",
+      "url": "https://www.youtube.com/watch?v=jscTiibclKY",
+      "status": "available",
+      "transcript": "transcripts/jscTiibclKY.json",
+      "summaryFile": "summaries/jscTiibclKY.json",
+      "cues": 823
+    },
+    {
+      "youtubeId": "FqIbeYqvGKA",
+      "title": "City Council October 3, 2022",
+      "runtime": "1:27:19",
+      "url": "https://www.youtube.com/watch?v=FqIbeYqvGKA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "8M9cshbe1vk",
+      "title": "Community Update September 21, 2022",
+      "runtime": "7:05",
+      "url": "https://www.youtube.com/watch?v=8M9cshbe1vk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "AOUO2vYHV84",
+      "title": "City Council September 28, 2022",
+      "runtime": "27:21",
+      "url": "https://www.youtube.com/watch?v=AOUO2vYHV84",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "f-VDawr8w6c",
+      "title": "Board of Works September 28, 2022",
+      "runtime": "18:17",
+      "url": "https://www.youtube.com/watch?v=f-VDawr8w6c",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Uznk1N2Tj8c",
+      "title": "Community Update September 28, 2022",
+      "runtime": "5:30",
+      "url": "https://www.youtube.com/watch?v=Uznk1N2Tj8c",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "V4maIXb81Z0",
+      "title": "Board of Works October 5 2022",
+      "runtime": "38:09",
+      "url": "https://www.youtube.com/watch?v=V4maIXb81Z0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "8jy2Kc96Wug",
+      "title": "Muncie Sanitary District October 5, 2022",
+      "runtime": "18:58",
+      "url": "https://www.youtube.com/watch?v=8jy2Kc96Wug",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "acs4Pw07H3w",
+      "title": "City Council: 2nd Finance Meeting October 5, 2022",
+      "runtime": "1:22:09",
+      "url": "https://www.youtube.com/watch?v=acs4Pw07H3w",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "i0cG2YXb6Ek",
+      "title": "Parks Board October 18 2022",
+      "runtime": "2:03:58",
+      "url": "https://www.youtube.com/watch?v=i0cG2YXb6Ek",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "01R3fXkdgTE",
+      "title": "Community Update October 12, 2022",
+      "runtime": "9:37",
+      "url": "https://www.youtube.com/watch?v=01R3fXkdgTE",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "SrgAS-4DOAo",
+      "title": "Board of Works October 12 2022",
+      "runtime": "9:11",
+      "url": "https://www.youtube.com/watch?v=SrgAS-4DOAo",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "s4HfTKPyQvc",
+      "title": "Community Update 11.2 2022",
+      "runtime": "5:52",
+      "url": "https://www.youtube.com/watch?v=s4HfTKPyQvc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "J4fYJPbFWwY",
+      "title": "Community Update 10.19 2022",
+      "runtime": "7:45",
+      "url": "https://www.youtube.com/watch?v=J4fYJPbFWwY",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "I2X40PB0x7I",
+      "title": "Muncie Sanitary District 10.19 2022",
+      "runtime": "25:37",
+      "url": "https://www.youtube.com/watch?v=I2X40PB0x7I",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "3n6aig6uWs0",
+      "title": "Board of Works 10.19 2022",
+      "runtime": "5:46",
+      "url": "https://www.youtube.com/watch?v=3n6aig6uWs0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Oa4PoFU9mCA",
+      "title": "Dream with Dan 10.20 2022",
+      "runtime": "48:34",
+      "url": "https://www.youtube.com/watch?v=Oa4PoFU9mCA",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "5IKS5HELG-o",
+      "title": "City Council 10.19 2022",
+      "runtime": "33:38",
+      "url": "https://www.youtube.com/watch?v=5IKS5HELG-o",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "TpIbCunWER4",
+      "title": "Muncie Redevelopment Commission 10.20 2022",
+      "runtime": "57:39",
+      "url": "https://www.youtube.com/watch?v=TpIbCunWER4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "lp_Snb8ftFk",
+      "title": "Community Update 10.26 2022",
+      "runtime": "5:42",
+      "url": "https://www.youtube.com/watch?v=lp_Snb8ftFk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "DB_zCr_P0k8",
+      "title": "Board of Works Meeting Oct. 26",
+      "runtime": "11:24",
+      "url": "https://www.youtube.com/watch?v=DB_zCr_P0k8",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "8Ofi28zl_OI",
+      "title": "McCulloch Revitalization groundbreaking",
+      "runtime": "1:59",
+      "url": "https://www.youtube.com/watch?v=8Ofi28zl_OI",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "6m0bxc-ZyGc",
+      "title": "Muncie Police Department gets State of the Art training",
+      "runtime": "3:44",
+      "url": "https://www.youtube.com/watch?v=6m0bxc-ZyGc",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "RTcA48BiyUU",
+      "title": "Muncie Fire Department holds annual ladder climb",
+      "runtime": "2:25",
+      "url": "https://www.youtube.com/watch?v=RTcA48BiyUU",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "PfyDUQpMvB4",
+      "title": "Muncie IronMan 2021",
+      "runtime": "3:08",
+      "url": "https://www.youtube.com/watch?v=PfyDUQpMvB4",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "R36hIe1BnDw",
+      "title": "City of Muncie Live Stream",
+      "runtime": "5:28",
+      "url": "https://www.youtube.com/watch?v=R36hIe1BnDw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "_0LyLd6rjXw",
+      "title": "Muncie Board of Works September 2nd 2020",
+      "runtime": "14:49",
+      "url": "https://www.youtube.com/watch?v=_0LyLd6rjXw",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "hwQVWoLmV3c",
+      "title": "Board of Works Meeting May 13th 2020",
+      "runtime": "31:56",
+      "url": "https://www.youtube.com/watch?v=hwQVWoLmV3c",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "wHC13TSwi1k",
+      "title": "Community Update May 11th 2020",
+      "runtime": "3:30",
+      "url": "https://www.youtube.com/watch?v=wHC13TSwi1k",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "9AQX9UvBDJ0",
+      "title": "Community Update May 8th 2020",
+      "runtime": "18:27",
+      "url": "https://www.youtube.com/watch?v=9AQX9UvBDJ0",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "bvn-ege4z8w",
+      "title": "Board of Works Meeting May 6th 2020",
+      "runtime": "24:06",
+      "url": "https://www.youtube.com/watch?v=bvn-ege4z8w",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Z6F0tV-B6Zg",
+      "title": "Muncie Board of Works April 29th 2020",
+      "runtime": "25:34",
+      "url": "https://www.youtube.com/watch?v=Z6F0tV-B6Zg",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Vgy1LbF2oto",
+      "title": "Board of Works April 22nd 2020",
+      "runtime": "24:42",
+      "url": "https://www.youtube.com/watch?v=Vgy1LbF2oto",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "Viy6r80zqms",
+      "title": "April 21st City of Muncie COVID 19 Update",
+      "runtime": "13:27",
+      "url": "https://www.youtube.com/watch?v=Viy6r80zqms",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "-Zo6nRPJPEk",
+      "title": "How to Use the Street Problem Reporting Hub",
+      "runtime": "6:46",
+      "url": "https://www.youtube.com/watch?v=-Zo6nRPJPEk",
+      "status": "pending"
+    },
+    {
+      "youtubeId": "KFc99Xx9o9M",
+      "title": "Parks and Recreation Convention",
+      "runtime": "4:17",
+      "url": "https://www.youtube.com/watch?v=KFc99Xx9o9M",
+      "status": "pending"
+    }
+  ]
+}

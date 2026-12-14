@@ -1,0 +1,3407 @@
+[
+  {
+    "text": "Good morning, everyone, and welcome to",
+    "start": 0.0,
+    "duration": 3.2
+  },
+  {
+    "text": "the November 18th meeting of the Muncie",
+    "start": 1.399,
+    "duration": 3.8
+  },
+  {
+    "text": "Board of Public Works and Safety. Please",
+    "start": 3.2,
+    "duration": 3.3
+  },
+  {
+    "text": "rise",
+    "start": 5.199,
+    "duration": 3.5
+  },
+  {
+    "text": "for the Pledge of Allegiance.",
+    "start": 6.5,
+    "duration": 4.399
+  },
+  {
+    "text": "I pledge allegiance to the flag of the",
+    "start": 8.699,
+    "duration": 4.601
+  },
+  {
+    "text": "United States of America and to the",
+    "start": 10.899,
+    "duration": 5.5
+  },
+  {
+    "text": "Republic for which it stands, one nation",
+    "start": 13.3,
+    "duration": 6.2
+  },
+  {
+    "text": "under God, indivisible with liberty and",
+    "start": 16.399,
+    "duration": 5.0
+  },
+  {
+    "text": "justice for all.",
+    "start": 19.5,
+    "duration": 3.1
+  },
+  {
+    "text": "Good morning, everyone. Roll call,",
+    "start": 21.399,
+    "duration": 1.9
+  },
+  {
+    "text": "please.",
+    "start": 22.6,
+    "duration": 1.299
+  },
+  {
+    "text": ">> Brad Bakere.",
+    "start": 23.299,
+    "duration": 1.401
+  },
+  {
+    "text": ">> Present.",
+    "start": 23.899,
+    "duration": 2.301
+  },
+  {
+    "text": ">> Doug Mawhorr.",
+    "start": 24.7,
+    "duration": 2.3
+  },
+  {
+    "text": "Kim Nations.",
+    "start": 26.2,
+    "duration": 2.3
+  },
+  {
+    "text": ">> Present. Present. We've been given the",
+    "start": 27.0,
+    "duration": 3.899
+  },
+  {
+    "text": "November 12th meeting uh minutes. Do we",
+    "start": 28.5,
+    "duration": 3.5
+  },
+  {
+    "text": "have a motion to approve?",
+    "start": 30.899,
+    "duration": 2.7
+  },
+  {
+    "text": ">> I make a motion to approve the the",
+    "start": 32.0,
+    "duration": 3.4
+  },
+  {
+    "text": "minutes from November 12th.",
+    "start": 33.599,
+    "duration": 3.101
+  },
+  {
+    "text": ">> And I would second it. Do we have any",
+    "start": 35.4,
+    "duration": 3.6
+  },
+  {
+    "text": "comments or questions?",
+    "start": 36.7,
+    "duration": 3.7
+  },
+  {
+    "text": "Okay, having none, all those in favor",
+    "start": 39.0,
+    "duration": 4.099
+  },
+  {
+    "text": "say aye. Aye. All those opposed? Motion",
+    "start": 40.4,
+    "duration": 5.3
+  },
+  {
+    "text": "carried. Um register of claims were",
+    "start": 43.099,
+    "duration": 5.5
+  },
+  {
+    "text": "provided to us uh by uh controller Matt",
+    "start": 45.7,
+    "duration": 4.599
+  },
+  {
+    "text": "Wagley.",
+    "start": 48.599,
+    "duration": 2.7
+  },
+  {
+    "text": "Good morning, Matt.",
+    "start": 50.299,
+    "duration": 3.0
+  },
+  {
+    "text": ">> Good morning, Matt Wagley, city",
+    "start": 51.299,
+    "duration": 4.101
+  },
+  {
+    "text": "controller. Uh there were a few",
+    "start": 53.299,
+    "duration": 4.701
+  },
+  {
+    "text": "questions um",
+    "start": 55.4,
+    "duration": 5.6
+  },
+  {
+    "text": "at the last meeting and as I always",
+    "start": 58.0,
+    "duration": 5.599
+  },
+  {
+    "text": "promise, I'll address them to the board",
+    "start": 61.0,
+    "duration": 4.599
+  },
+  {
+    "text": "as well as the next meeting just to get",
+    "start": 63.599,
+    "duration": 3.901
+  },
+  {
+    "text": "it on the record.",
+    "start": 65.599,
+    "duration": 3.6
+  },
+  {
+    "text": "Uh there was a question regarding the",
+    "start": 67.5,
+    "duration": 4.3
+  },
+  {
+    "text": "three Bears concession that was candy",
+    "start": 69.199,
+    "duration": 4.601
+  },
+  {
+    "text": "for trunk or treat.",
+    "start": 71.8,
+    "duration": 5.299
+  },
+  {
+    "text": "That was a 50/50 split between the",
+    "start": 73.8,
+    "duration": 6.399
+  },
+  {
+    "text": "police and fire departments.",
+    "start": 77.099,
+    "duration": 4.701
+  },
+  {
+    "text": "Both, I believe, coming out of their",
+    "start": 80.199,
+    "duration": 5.201
+  },
+  {
+    "text": "community engagement",
+    "start": 81.8,
+    "duration": 4.899
+  },
+  {
+    "text": "uh",
+    "start": 85.4,
+    "duration": 2.5
+  },
+  {
+    "text": "funds.",
+    "start": 86.699,
+    "duration": 4.301
+  },
+  {
+    "text": "Um the total was $2,000. That was 500",
+    "start": 87.9,
+    "duration": 5.0
+  },
+  {
+    "text": "hot dogs",
+    "start": 91.0,
+    "duration": 5.4
+  },
+  {
+    "text": "and 500 hot chocolates.",
+    "start": 92.9,
+    "duration": 6.1
+  },
+  {
+    "text": "Um there was also a question about the",
+    "start": 96.4,
+    "duration": 7.0
+  },
+  {
+    "text": "Price House clean out at Prairie Creek.",
+    "start": 99.0,
+    "duration": 5.8
+  },
+  {
+    "text": "Uh",
+    "start": 103.4,
+    "duration": 5.699
+  },
+  {
+    "text": "that was the invoice listed uh they're",
+    "start": 104.8,
+    "duration": 7.6
+  },
+  {
+    "text": "cleaning up the the 35 acres that that",
+    "start": 109.099,
+    "duration": 5.901
+  },
+  {
+    "text": "is the campgrounds. There were two there",
+    "start": 112.4,
+    "duration": 5.4
+  },
+  {
+    "text": "are over 230 campsites",
+    "start": 115.0,
+    "duration": 5.892
+  },
+  {
+    "text": "and they were it was removal of deck",
+    "start": 117.8,
+    "duration": 4.592
+  },
+  {
+    "text": "because there were a lot of deck",
+    "start": 120.892,
+    "duration": 3.3
+  },
+  {
+    "text": "structures",
+    "start": 122.392,
+    "duration": 3.4
+  },
+  {
+    "text": "permanent structures that had to be",
+    "start": 124.192,
+    "duration": 5.0
+  },
+  {
+    "text": "removed. So that involves some equipment",
+    "start": 125.792,
+    "duration": 4.5
+  },
+  {
+    "text": "and manpower.",
+    "start": 129.192,
+    "duration": 2.7
+  },
+  {
+    "text": ">> That makes sense.",
+    "start": 130.292,
+    "duration": 4.2
+  },
+  {
+    "text": ">> Um okay, as far as the claims for this",
+    "start": 131.892,
+    "duration": 6.1
+  },
+  {
+    "text": "week, I did email out yesterday. I",
+    "start": 134.492,
+    "duration": 6.1
+  },
+  {
+    "text": "covered some of the larger claims.",
+    "start": 137.992,
+    "duration": 5.4
+  },
+  {
+    "text": "On page eight, there was a claim or",
+    "start": 140.592,
+    "duration": 4.2
+  },
+  {
+    "text": "there was a",
+    "start": 143.392,
+    "duration": 4.3
+  },
+  {
+    "text": "a claim for dirt works and asphalt",
+    "start": 144.792,
+    "duration": 4.3
+  },
+  {
+    "text": "paving",
+    "start": 147.692,
+    "duration": 4.7
+  },
+  {
+    "text": "uh for $68,616.",
+    "start": 149.092,
+    "duration": 3.3
+  },
+  {
+    "text": "That's uh",
+    "start": 152.992,
+    "duration": 4.0
+  },
+  {
+    "text": "Muncie Fire Station 3. It was a concrete",
+    "start": 154.292,
+    "duration": 7.4
+  },
+  {
+    "text": "slab removal and replacement.",
+    "start": 156.992,
+    "duration": 6.8
+  },
+  {
+    "text": "I had the statistics as far as the size.",
+    "start": 161.692,
+    "duration": 3.9
+  },
+  {
+    "text": "It's a pretty good size slab and it's 6",
+    "start": 163.792,
+    "duration": 4.5
+  },
+  {
+    "text": "in thick. So that would involve quite a",
+    "start": 165.592,
+    "duration": 4.6
+  },
+  {
+    "text": "bit of concrete.",
+    "start": 168.292,
+    "duration": 6.4
+  },
+  {
+    "text": "Page 15, a claim to HWC Engineering for",
+    "start": 170.192,
+    "duration": 7.5
+  },
+  {
+    "text": "$24,845.39.",
+    "start": 174.692,
+    "duration": 3.0
+  },
+  {
+    "text": "That was for the Kittelman Trailhead.",
+    "start": 179.192,
+    "duration": 5.2
+  },
+  {
+    "text": "Uh that was for staff costs and",
+    "start": 181.992,
+    "duration": 4.5
+  },
+  {
+    "text": "inspections.",
+    "start": 184.392,
+    "duration": 5.7
+  },
+  {
+    "text": "Um page 10, there were two opioid",
+    "start": 186.492,
+    "duration": 4.9
+  },
+  {
+    "text": "grants.",
+    "start": 190.092,
+    "duration": 3.9
+  },
+  {
+    "text": "Uh one to Brothers to Brothers for",
+    "start": 191.392,
+    "duration": 6.4
+  },
+  {
+    "text": "$25,000 and one to the",
+    "start": 193.992,
+    "duration": 7.3
+  },
+  {
+    "text": "Urban Light Community Church, which uh",
+    "start": 197.792,
+    "duration": 7.8
+  },
+  {
+    "text": "its Arty House is a recovery center and",
+    "start": 201.292,
+    "duration": 8.9
+  },
+  {
+    "text": "the claim for that one was $17,083.60.",
+    "start": 205.592,
+    "duration": 4.6
+  },
+  {
+    "text": "Um but if you had any other questions,",
+    "start": 211.292,
+    "duration": 4.3
+  },
+  {
+    "text": "I'm happy to answer them.",
+    "start": 213.192,
+    "duration": 6.6
+  },
+  {
+    "text": ">> And I I'm curious to know um",
+    "start": 215.592,
+    "duration": 6.2
+  },
+  {
+    "text": "what is Brothers to Brothers doing with",
+    "start": 219.792,
+    "duration": 3.8
+  },
+  {
+    "text": "the opioid grant?",
+    "start": 221.792,
+    "duration": 3.3
+  },
+  {
+    "text": ">> Uh",
+    "start": 223.592,
+    "duration": 3.2
+  },
+  {
+    "text": "it didn't have the particulars on the",
+    "start": 225.092,
+    "duration": 3.8
+  },
+  {
+    "text": "invoice. I do know that those are",
+    "start": 226.792,
+    "duration": 4.5
+  },
+  {
+    "text": "restricted funds, so they're they are",
+    "start": 228.892,
+    "duration": 5.6
+  },
+  {
+    "text": "restricted to treatment, I believe, like",
+    "start": 231.292,
+    "duration": 4.0
+  },
+  {
+    "text": "recovery.",
+    "start": 234.492,
+    "duration": 2.6
+  },
+  {
+    "text": ">> Brothers to Brothers is a young male",
+    "start": 235.292,
+    "duration": 4.2
+  },
+  {
+    "text": "male mentoring program.",
+    "start": 237.092,
+    "duration": 5.4
+  },
+  {
+    "text": ">> It I I it did reference recovery, but I",
+    "start": 239.492,
+    "duration": 4.802
+  },
+  {
+    "text": "can I can pull the invoice and see if",
+    "start": 242.492,
+    "duration": 4.202
+  },
+  {
+    "text": "there were any more details. Be happy to",
+    "start": 244.294,
+    "duration": 3.0
+  },
+  {
+    "text": "send that out.",
+    "start": 246.694,
+    "duration": 2.9
+  },
+  {
+    "text": ">> I'm not saying that there's any,",
+    "start": 247.294,
+    "duration": 2.9
+  },
+  {
+    "text": "you know.",
+    "start": 249.594,
+    "duration": 0.9
+  },
+  {
+    "text": ">> Sure.",
+    "start": 250.194,
+    "duration": 2.3
+  },
+  {
+    "text": ">> :0 But it's it's it's very curious.",
+    "start": 250.494,
+    "duration": 3.4
+  },
+  {
+    "text": "They're known for one thing.",
+    "start": 252.494,
+    "duration": 2.0
+  },
+  {
+    "text": ">> :0 Mhm.",
+    "start": 253.894,
+    "duration": 4.2
+  },
+  {
+    "text": ">> :0 That's male male specific",
+    "start": 254.494,
+    "duration": 4.999
+  },
+  {
+    "text": "mentoring",
+    "start": 258.094,
+    "duration": 1.899
+  },
+  {
+    "text": "youth.",
+    "start": 259.493,
+    "duration": 1.101
+  },
+  {
+    "text": ">> :0 Mhm.",
+    "start": 259.993,
+    "duration": 4.301
+  },
+  {
+    "text": ">> :0 Where's the opioid connection?",
+    "start": 260.594,
+    "duration": 4.5
+  },
+  {
+    "text": "That's what I'm wondering.",
+    "start": 264.294,
+    "duration": 1.2
+  },
+  {
+    "text": ">> :0 Sure.",
+    "start": 265.094,
+    "duration": 3.2
+  },
+  {
+    "text": ">> :0 Looks like we might get an answer",
+    "start": 265.494,
+    "duration": 3.0
+  },
+  {
+    "text": "here.",
+    "start": 268.294,
+    "duration": 1.0
+  },
+  {
+    "text": ">> :0 Oh.",
+    "start": 268.494,
+    "duration": 2.1
+  },
+  {
+    "text": ">> that.",
+    "start": 269.294,
+    "duration": 2.5
+  },
+  {
+    "text": "I am part of that committee. It was",
+    "start": 270.594,
+    "duration": 3.7
+  },
+  {
+    "text": "voted unanimously by that committee. Uh",
+    "start": 271.794,
+    "duration": 4.0
+  },
+  {
+    "text": "they have turned down several",
+    "start": 274.294,
+    "duration": 4.3
+  },
+  {
+    "text": "applications. They felt that it matched",
+    "start": 275.794,
+    "duration": 4.7
+  },
+  {
+    "text": "what they provided",
+    "start": 278.594,
+    "duration": 5.2
+  },
+  {
+    "text": "uh similar similar type services for the",
+    "start": 280.494,
+    "duration": 5.6
+  },
+  {
+    "text": "uh Boys and Girls Club, which uh has",
+    "start": 283.794,
+    "duration": 4.3
+  },
+  {
+    "text": "received funds as well through that same",
+    "start": 286.094,
+    "duration": 3.3
+  },
+  {
+    "text": "restricted.",
+    "start": 288.094,
+    "duration": 3.6
+  },
+  {
+    "text": "I'm not a voting member, uh but I will",
+    "start": 289.394,
+    "duration": 5.4
+  },
+  {
+    "text": "say that that committee uh",
+    "start": 291.694,
+    "duration": 4.8
+  },
+  {
+    "text": "voted for it unanimously.",
+    "start": 294.794,
+    "duration": 3.0
+  },
+  {
+    "text": ">> which committee are you referring to?",
+    "start": 296.494,
+    "duration": 3.4
+  },
+  {
+    "text": ">> :0 The opioid committee that was set up",
+    "start": 297.794,
+    "duration": 3.7
+  },
+  {
+    "text": "when that when those funds became",
+    "start": 299.894,
+    "duration": 2.0
+  },
+  {
+    "text": "available.",
+    "start": 301.494,
+    "duration": 2.0
+  },
+  {
+    "text": ">> :0 Okay. I don't know the details about",
+    "start": 301.894,
+    "duration": 3.4
+  },
+  {
+    "text": "how that money is",
+    "start": 303.494,
+    "duration": 2.3
+  },
+  {
+    "text": "uh distributed.",
+    "start": 305.294,
+    "duration": 2.3
+  },
+  {
+    "text": ">> :0 Yeah. They have rejected several",
+    "start": 305.794,
+    "duration": 3.7
+  },
+  {
+    "text": "applications that didn't meet the",
+    "start": 307.594,
+    "duration": 2.9
+  },
+  {
+    "text": "there's",
+    "start": 309.494,
+    "duration": 2.9
+  },
+  {
+    "text": "the it the federal government was very",
+    "start": 310.494,
+    "duration": 4.0
+  },
+  {
+    "text": "specific on what it could be spent on,",
+    "start": 312.394,
+    "duration": 2.5
+  },
+  {
+    "text": ">> :0 Mhm.",
+    "start": 314.494,
+    "duration": 2.7
+  },
+  {
+    "text": ">> :0 and it met all of those requirements.",
+    "start": 314.894,
+    "duration": 4.1
+  },
+  {
+    "text": ">> :0 I wonder what are the requirements",
+    "start": 317.194,
+    "duration": 2.4
+  },
+  {
+    "text": "that they met?",
+    "start": 318.994,
+    "duration": 2.9
+  },
+  {
+    "text": ">> :0 Well, it's all public. I don't know",
+    "start": 319.594,
+    "duration": 3.9
+  },
+  {
+    "text": "them off the top of my head, but there's",
+    "start": 321.894,
+    "duration": 3.5
+  },
+  {
+    "text": "a whole list of things and and there's a",
+    "start": 323.494,
+    "duration": 4.0
+  },
+  {
+    "text": "few things that you can't do.",
+    "start": 325.394,
+    "duration": 4.7
+  },
+  {
+    "text": "Um but it met all of those requirements.",
+    "start": 327.494,
+    "duration": 3.5
+  },
+  {
+    "text": "So um",
+    "start": 330.094,
+    "duration": 2.5
+  },
+  {
+    "text": ">> :0 Do some of that have to do with",
+    "start": 330.994,
+    "duration": 2.7
+  },
+  {
+    "text": "recovering recovery?",
+    "start": 332.594,
+    "duration": 2.9
+  },
+  {
+    "text": ">> :0 That's exactly what it is. It has to",
+    "start": 333.694,
+    "duration": 5.0
+  },
+  {
+    "text": "do with with the the facilities and um",
+    "start": 335.494,
+    "duration": 7.1
+  },
+  {
+    "text": "and recovery and teaching abstinence uh",
+    "start": 338.694,
+    "duration": 6.8
+  },
+  {
+    "text": "of of getting involved in um",
+    "start": 342.594,
+    "duration": 4.0
+  },
+  {
+    "text": ">> :0 Maybe that's the",
+    "start": 345.494,
+    "duration": 3.2
+  },
+  {
+    "text": ">> :0 challenges. It's not opioid",
+    "start": 346.594,
+    "duration": 5.0
+  },
+  {
+    "text": "necessarily. It's any type of substance",
+    "start": 348.694,
+    "duration": 6.4
+  },
+  {
+    "text": "abuse is allowable with those opioid",
+    "start": 351.594,
+    "duration": 4.1
+  },
+  {
+    "text": "opioids.",
+    "start": 355.094,
+    "duration": 1.8
+  },
+  {
+    "text": ">> not specific to opioid?",
+    "start": 355.694,
+    "duration": 3.1
+  },
+  {
+    "text": ">> :0 No, it's not. It's not at all. It's",
+    "start": 356.894,
+    "duration": 4.1
+  },
+  {
+    "text": "all about recovery and a lot of it there",
+    "start": 358.794,
+    "duration": 3.8
+  },
+  {
+    "text": "some of the agencies that have received",
+    "start": 360.994,
+    "duration": 3.501
+  },
+  {
+    "text": "support and we've done I don't know,",
+    "start": 362.594,
+    "duration": 3.901
+  },
+  {
+    "text": "maybe 300-400,000",
+    "start": 364.495,
+    "duration": 3.0
+  },
+  {
+    "text": "now,",
+    "start": 366.495,
+    "duration": 5.3
+  },
+  {
+    "text": "um, of the 1.4 million that we had. Um,",
+    "start": 367.495,
+    "duration": 6.6
+  },
+  {
+    "text": "some of them have been uh,",
+    "start": 371.795,
+    "duration": 4.9
+  },
+  {
+    "text": "mental health. Uh, some of them have",
+    "start": 374.095,
+    "duration": 5.2
+  },
+  {
+    "text": "been uh, just helping people through the",
+    "start": 376.695,
+    "duration": 5.7
+  },
+  {
+    "text": "process, providing the other one, the",
+    "start": 379.295,
+    "duration": 5.5
+  },
+  {
+    "text": "the Urban Light was that's providing",
+    "start": 382.395,
+    "duration": 5.2
+  },
+  {
+    "text": "housing uh, for those who are working",
+    "start": 384.795,
+    "duration": 4.8
+  },
+  {
+    "text": "their way through it. So I don't know",
+    "start": 387.595,
+    "duration": 4.8
+  },
+  {
+    "text": "exactly what um, I don't have access to",
+    "start": 389.595,
+    "duration": 5.1
+  },
+  {
+    "text": "those applications cuz I'm not a voting",
+    "start": 392.395,
+    "duration": 4.2
+  },
+  {
+    "text": "member, but I do attend and I provide",
+    "start": 394.695,
+    "duration": 4.2
+  },
+  {
+    "text": "the financial information each month.",
+    "start": 396.595,
+    "duration": 3.6
+  },
+  {
+    "text": "But I do know it was voted for",
+    "start": 398.895,
+    "duration": 2.4
+  },
+  {
+    "text": "unanimously.",
+    "start": 400.195,
+    "duration": 1.6
+  },
+  {
+    "text": ">> So seems",
+    "start": 401.295,
+    "duration": 2.4
+  },
+  {
+    "text": ">> And I know several have been rejected.",
+    "start": 401.795,
+    "duration": 3.3
+  },
+  {
+    "text": ">> Okay. So",
+    "start": 403.695,
+    "duration": 1.9
+  },
+  {
+    "text": "it seems like",
+    "start": 405.095,
+    "duration": 2.0
+  },
+  {
+    "text": ">> They look that committee looks at it.",
+    "start": 405.595,
+    "duration": 3.784
+  },
+  {
+    "text": "There is medical professionals on",
+    "start": 407.095,
+    "duration": 3.8
+  },
+  {
+    "text": "[clears throat] there. Uh, the",
+    "start": 409.379,
+    "duration": 3.916
+  },
+  {
+    "text": "prosecuting attorney is on that board.",
+    "start": 410.895,
+    "duration": 4.3
+  },
+  {
+    "text": "Former firefighter is on that board. A",
+    "start": 413.295,
+    "duration": 3.2
+  },
+  {
+    "text": "retired firefighter.",
+    "start": 415.195,
+    "duration": 3.8
+  },
+  {
+    "text": ">> is not trying to prove that it was is is",
+    "start": 416.495,
+    "duration": 4.6
+  },
+  {
+    "text": ">> I just can't answer those I can't answer",
+    "start": 418.995,
+    "duration": 3.4
+  },
+  {
+    "text": "your question.",
+    "start": 421.095,
+    "duration": 1.6
+  },
+  {
+    "text": ">> Right.",
+    "start": 422.395,
+    "duration": 1.9
+  },
+  {
+    "text": ">> But I know that that committee, which",
+    "start": 422.695,
+    "duration": 3.8
+  },
+  {
+    "text": "was assigned the responsibility of doing",
+    "start": 424.295,
+    "duration": 3.9
+  },
+  {
+    "text": "it, voted for it unanimously.",
+    "start": 426.495,
+    "duration": 4.6
+  },
+  {
+    "text": ">> that. My uh, my question was is was",
+    "start": 428.195,
+    "duration": 5.2
+  },
+  {
+    "text": "pointed at trying to figure out what's",
+    "start": 431.095,
+    "duration": 5.3
+  },
+  {
+    "text": "the service so that this because there's",
+    "start": 433.395,
+    "duration": 5.1
+  },
+  {
+    "text": "if if there's a new service that they're",
+    "start": 436.395,
+    "duration": 3.5
+  },
+  {
+    "text": "rendering, it'd be nice for the",
+    "start": 438.495,
+    "duration": 3.1
+  },
+  {
+    "text": "community to know and understand that.",
+    "start": 439.895,
+    "duration": 3.3
+  },
+  {
+    "text": "So anyone watching can say, oh, did you",
+    "start": 441.595,
+    "duration": 4.0
+  },
+  {
+    "text": "know they had this program going on? Or",
+    "start": 443.195,
+    "duration": 4.2
+  },
+  {
+    "text": "it could be connected to youth and the",
+    "start": 445.595,
+    "duration": 3.3
+  },
+  {
+    "text": "parents of those youth and the parents",
+    "start": 447.395,
+    "duration": 3.9
+  },
+  {
+    "text": "having had or is going through some sort",
+    "start": 448.895,
+    "duration": 2.5
+  },
+  {
+    "text": "of",
+    "start": 451.295,
+    "duration": 1.2
+  },
+  {
+    "text": ">> Well, what I will do is I will have",
+    "start": 451.395,
+    "duration": 3.2
+  },
+  {
+    "text": "Linda Daniel reach out to you personally",
+    "start": 452.495,
+    "duration": 4.3
+  },
+  {
+    "text": "then and then you No, no, no. I mean so",
+    "start": 454.595,
+    "duration": 4.7
+  },
+  {
+    "text": "that you can have that answer. I I am",
+    "start": 456.795,
+    "duration": 4.0
+  },
+  {
+    "text": "saying and I've said it a couple times,",
+    "start": 459.295,
+    "duration": 2.5
+  },
+  {
+    "text": "I don't know",
+    "start": 460.795,
+    "duration": 1.4
+  },
+  {
+    "text": ">> Right.",
+    "start": 461.795,
+    "duration": 2.7
+  },
+  {
+    "text": ">> uh, what they were doing. I'm not a",
+    "start": 462.195,
+    "duration": 4.3
+  },
+  {
+    "text": "voting member. I'm just there to provide",
+    "start": 464.495,
+    "duration": 4.9
+  },
+  {
+    "text": "the financial balances and and then",
+    "start": 466.495,
+    "duration": 4.6
+  },
+  {
+    "text": "follow the process. And when they vote",
+    "start": 469.395,
+    "duration": 4.0
+  },
+  {
+    "text": "for it, we release the funds. When they",
+    "start": 471.095,
+    "duration": 4.2
+  },
+  {
+    "text": "don't vote for it, we don't release",
+    "start": 473.395,
+    "duration": 3.0
+  },
+  {
+    "text": ">> probably similar cuz you mentioned the",
+    "start": 475.295,
+    "duration": 3.3
+  },
+  {
+    "text": "Boys & Girls Club. It's probably similar",
+    "start": 476.395,
+    "duration": 4.1
+  },
+  {
+    "text": ">> Yep. I think it's it's teaching",
+    "start": 478.595,
+    "duration": 4.7
+  },
+  {
+    "text": "abstinence of getting involved in um,",
+    "start": 480.495,
+    "duration": 4.8
+  },
+  {
+    "text": "bad substances. We'll put it that way.",
+    "start": 483.295,
+    "duration": 3.1
+  },
+  {
+    "text": "It's my guess.",
+    "start": 485.295,
+    "duration": 2.0
+  },
+  {
+    "text": ">> It seems like to me that they",
+    "start": 486.395,
+    "duration": 2.302
+  },
+  {
+    "text": ">> But I just don't want to say it in a",
+    "start": 487.295,
+    "duration": 3.602
+  },
+  {
+    "text": "public meeting that this is",
+    "start": 488.697,
+    "duration": 4.1
+  },
+  {
+    "text": "what it's for. I don't know.",
+    "start": 490.897,
+    "duration": 3.0
+  },
+  {
+    "text": ">> The um",
+    "start": 492.797,
+    "duration": 3.1
+  },
+  {
+    "text": "opportunities for spending that grant",
+    "start": 493.897,
+    "duration": 4.0
+  },
+  {
+    "text": "are more holistic than just",
+    "start": 495.897,
+    "duration": 3.6
+  },
+  {
+    "text": "for the opioid itself.",
+    "start": 497.897,
+    "duration": 3.4
+  },
+  {
+    "text": ">> Yeah, the opioid is the companies that",
+    "start": 499.497,
+    "duration": 4.8
+  },
+  {
+    "text": "paid, but it is for all types of",
+    "start": 501.297,
+    "duration": 5.7
+  },
+  {
+    "text": "services that that handle recovery.",
+    "start": 504.297,
+    "duration": 4.4
+  },
+  {
+    "text": ">> Which is which is great.",
+    "start": 506.997,
+    "duration": 4.3
+  },
+  {
+    "text": ">> Yes, it is. It is. And I didn't mean",
+    "start": 508.697,
+    "duration": 3.699
+  },
+  {
+    "text": "that you were",
+    "start": 511.297,
+    "duration": 2.599
+  },
+  {
+    "text": "questioning that. You just I can't",
+    "start": 512.396,
+    "duration": 3.601
+  },
+  {
+    "text": "answer those questions,",
+    "start": 513.896,
+    "duration": 3.601
+  },
+  {
+    "text": "but Linda",
+    "start": 515.997,
+    "duration": 3.5
+  },
+  {
+    "text": "in particular could,",
+    "start": 517.497,
+    "duration": 5.3
+  },
+  {
+    "text": "who's a retired IU health nurse,",
+    "start": 519.497,
+    "duration": 5.3
+  },
+  {
+    "text": "dealt in that industry, one of my",
+    "start": 522.797,
+    "duration": 3.0
+  },
+  {
+    "text": "appointees.",
+    "start": 524.797,
+    "duration": 2.8
+  },
+  {
+    "text": ">> It'd be nice to know",
+    "start": 525.797,
+    "duration": 4.8
+  },
+  {
+    "text": "just be nice to know that what services,",
+    "start": 527.597,
+    "duration": 4.2
+  },
+  {
+    "text": "especially with the Boys and Girls Club",
+    "start": 530.597,
+    "duration": 3.3
+  },
+  {
+    "text": "as well, if there's another",
+    "start": 531.797,
+    "duration": 5.5
+  },
+  {
+    "text": "avenue to send our kids, our youth to",
+    "start": 533.897,
+    "duration": 6.3
+  },
+  {
+    "text": "receive a treatment that or some sort of",
+    "start": 537.297,
+    "duration": 5.5
+  },
+  {
+    "text": ">> Like I said, I do not know exactly what",
+    "start": 540.197,
+    "duration": 4.3
+  },
+  {
+    "text": "it is, but I will have Linda get you",
+    "start": 542.797,
+    "duration": 3.5
+  },
+  {
+    "text": "that information and then you're welcome",
+    "start": 544.497,
+    "duration": 2.6
+  },
+  {
+    "text": "to share it.",
+    "start": 546.297,
+    "duration": 2.1
+  },
+  {
+    "text": ">> Okay.",
+    "start": 547.097,
+    "duration": 2.9
+  },
+  {
+    "text": ">> I don't know. I just know that they",
+    "start": 548.397,
+    "duration": 3.6
+  },
+  {
+    "text": "voted for it unanimously and we they've",
+    "start": 549.997,
+    "duration": 3.7
+  },
+  {
+    "text": "turned down several, so there were",
+    "start": 551.997,
+    "duration": 3.8
+  },
+  {
+    "text": "things that just did not fit what the",
+    "start": 553.697,
+    "duration": 5.3
+  },
+  {
+    "text": "government required those",
+    "start": 555.797,
+    "duration": 4.8
+  },
+  {
+    "text": "restricted funds to go toward.",
+    "start": 558.997,
+    "duration": 2.3
+  },
+  {
+    "text": ">> Great.",
+    "start": 560.597,
+    "duration": 1.1
+  },
+  {
+    "text": ">> So.",
+    "start": 561.297,
+    "duration": 1.1
+  },
+  {
+    "text": ">> Thank you, mayor.",
+    "start": 561.697,
+    "duration": 1.7
+  },
+  {
+    "text": ">> Okay.",
+    "start": 562.397,
+    "duration": 2.7
+  },
+  {
+    "text": ">> Any other comments or questions?",
+    "start": 563.397,
+    "duration": 4.9
+  },
+  {
+    "text": ">> Yeah, I can I can reach out to Linda and",
+    "start": 565.097,
+    "duration": 4.1
+  },
+  {
+    "text": "just",
+    "start": 568.297,
+    "duration": 2.8
+  },
+  {
+    "text": "basically find out the criteria that",
+    "start": 569.197,
+    "duration": 5.6
+  },
+  {
+    "text": "they use and report back.",
+    "start": 571.097,
+    "duration": 4.7
+  },
+  {
+    "text": ">> Okay.",
+    "start": 574.797,
+    "duration": 2.1
+  },
+  {
+    "text": ">> I mean, if you want to know in",
+    "start": 575.797,
+    "duration": 2.9
+  },
+  {
+    "text": "particular about Brothers to Brothers, I",
+    "start": 576.897,
+    "duration": 4.2
+  },
+  {
+    "text": "can ask her about she's she's one of our",
+    "start": 578.697,
+    "duration": 3.7
+  },
+  {
+    "text": "neighbors, so.",
+    "start": 581.097,
+    "duration": 2.4
+  },
+  {
+    "text": ">> Well, Boys and Girls Club makes me",
+    "start": 582.397,
+    "duration": 3.0
+  },
+  {
+    "text": "curious, too. So I I'm curious about the",
+    "start": 583.497,
+    "duration": 4.0
+  },
+  {
+    "text": "connection to the youth and how it's",
+    "start": 585.397,
+    "duration": 3.6
+  },
+  {
+    "text": "being used",
+    "start": 587.497,
+    "duration": 2.4
+  },
+  {
+    "text": "to serve the youth.",
+    "start": 588.997,
+    "duration": 2.0
+  },
+  {
+    "text": ">> I'll reach out to Linda.",
+    "start": 589.897,
+    "duration": 1.8
+  },
+  {
+    "text": ">> Yeah.",
+    "start": 590.997,
+    "duration": 1.4
+  },
+  {
+    "text": ">> I'm happy to do that.",
+    "start": 591.697,
+    "duration": 2.0
+  },
+  {
+    "text": ">> can share that stuff in our neighborhood",
+    "start": 592.397,
+    "duration": 3.2
+  },
+  {
+    "text": "meetings and other public places.",
+    "start": 593.697,
+    "duration": 2.4
+  },
+  {
+    "text": ">> Sure.",
+    "start": 595.597,
+    "duration": 1.8
+  },
+  {
+    "text": ">> It could be stuff they're already doing",
+    "start": 596.097,
+    "duration": 2.4
+  },
+  {
+    "text": "that",
+    "start": 597.397,
+    "duration": 3.0
+  },
+  {
+    "text": "part of their programming already, so.",
+    "start": 598.497,
+    "duration": 4.3
+  },
+  {
+    "text": "Okay.",
+    "start": 600.397,
+    "duration": 3.7
+  },
+  {
+    "text": "Do we have a motion to approve?",
+    "start": 602.797,
+    "duration": 2.4
+  },
+  {
+    "text": ">> I'll make a motion to approve.",
+    "start": 604.097,
+    "duration": 2.6
+  },
+  {
+    "text": ">> And I would second.",
+    "start": 605.197,
+    "duration": 4.614
+  },
+  {
+    "text": "Do we have any comments or questions?",
+    "start": 606.697,
+    "duration": 3.8
+  },
+  {
+    "text": "[snorts]",
+    "start": 609.811,
+    "duration": 1.787
+  },
+  {
+    "text": "Hi, Jerry. Good morning.",
+    "start": 610.497,
+    "duration": 1.701
+  },
+  {
+    "text": ">> Good morning.",
+    "start": 611.598,
+    "duration": 1.9
+  },
+  {
+    "text": ">> Jerry Wise, Muncy.",
+    "start": 612.198,
+    "duration": 2.3
+  },
+  {
+    "text": ">> You know, it's",
+    "start": 613.498,
+    "duration": 4.0
+  },
+  {
+    "text": "it's it's cold outside.",
+    "start": 614.498,
+    "duration": 4.8
+  },
+  {
+    "text": ">> That's That's why I'm growing this, so",
+    "start": 617.498,
+    "duration": 3.2
+  },
+  {
+    "text": "as it's cold.",
+    "start": 619.298,
+    "duration": 3.6
+  },
+  {
+    "text": "Um I'd mentioned before I think it would",
+    "start": 620.698,
+    "duration": 4.5
+  },
+  {
+    "text": "be good for the public for to know the",
+    "start": 622.898,
+    "duration": 6.2
+  },
+  {
+    "text": "expenses and the revenue for um Tuley",
+    "start": 625.198,
+    "duration": 7.7
+  },
+  {
+    "text": "Pool. And two, I'm willing to help on",
+    "start": 629.098,
+    "duration": 6.8
+  },
+  {
+    "text": "doing a pie chart so the city can again",
+    "start": 632.898,
+    "duration": 5.5
+  },
+  {
+    "text": "you know the total budget and then what",
+    "start": 635.898,
+    "duration": 4.2
+  },
+  {
+    "text": "the major items are.",
+    "start": 638.398,
+    "duration": 3.3
+  },
+  {
+    "text": ">> Would would really",
+    "start": 640.098,
+    "duration": 2.7
+  },
+  {
+    "text": "um",
+    "start": 641.698,
+    "duration": 3.5
+  },
+  {
+    "text": "would recommend you going to the Parks",
+    "start": 642.798,
+    "duration": 4.7
+  },
+  {
+    "text": "Recreation um the Parks Board meeting.",
+    "start": 645.198,
+    "duration": 4.6
+  },
+  {
+    "text": "I'm sorry. Because the that's where",
+    "start": 647.498,
+    "duration": 5.5
+  },
+  {
+    "text": "that's all falls into and they will have",
+    "start": 649.798,
+    "duration": 5.9
+  },
+  {
+    "text": "the the debits and the credits for that.",
+    "start": 652.998,
+    "duration": 4.8
+  },
+  {
+    "text": "They will have the complete details. We",
+    "start": 655.698,
+    "duration": 4.3
+  },
+  {
+    "text": "don't have access to the to the receipts",
+    "start": 657.798,
+    "duration": 2.3
+  },
+  {
+    "text": "of",
+    "start": 659.998,
+    "duration": 2.2
+  },
+  {
+    "text": ">> Is that upstairs?",
+    "start": 660.098,
+    "duration": 3.0
+  },
+  {
+    "text": ">> Um",
+    "start": 662.198,
+    "duration": 1.9
+  },
+  {
+    "text": "it's",
+    "start": 663.098,
+    "duration": 1.9
+  },
+  {
+    "text": "Parks Board.",
+    "start": 664.098,
+    "duration": 2.4
+  },
+  {
+    "text": ">> The Parks Board, I'm sorry. Yeah.",
+    "start": 664.998,
+    "duration": 2.8
+  },
+  {
+    "text": ">> Or is that upstairs or",
+    "start": 666.498,
+    "duration": 3.1
+  },
+  {
+    "text": ">> He's saying where is the meeting where",
+    "start": 667.798,
+    "duration": 2.2
+  },
+  {
+    "text": "is asking.",
+    "start": 669.598,
+    "duration": 1.2
+  },
+  {
+    "text": ">> The meeting is happening",
+    "start": 669.998,
+    "duration": 2.1
+  },
+  {
+    "text": ">> Right in this room here and the meetings",
+    "start": 670.798,
+    "duration": 3.1
+  },
+  {
+    "text": "are held. But I'm just I want to make",
+    "start": 672.098,
+    "duration": 4.3
+  },
+  {
+    "text": "sure you get your your answers and I",
+    "start": 673.898,
+    "duration": 4.4
+  },
+  {
+    "text": "would go to them the Parks Board cuz",
+    "start": 676.398,
+    "duration": 3.9
+  },
+  {
+    "text": "they deal with all the expenses and they",
+    "start": 678.298,
+    "duration": 3.6
+  },
+  {
+    "text": "they understand the revenue coming in",
+    "start": 680.298,
+    "duration": 3.8
+  },
+  {
+    "text": "too. And so they're responsible for that",
+    "start": 681.898,
+    "duration": 3.2
+  },
+  {
+    "text": "budget.",
+    "start": 684.098,
+    "duration": 1.9
+  },
+  {
+    "text": ">> When is the meeting?",
+    "start": 685.098,
+    "duration": 2.5
+  },
+  {
+    "text": ">> That was yesterday last night, I",
+    "start": 685.998,
+    "duration": 4.6
+  },
+  {
+    "text": "believe. And it's the same",
+    "start": 687.598,
+    "duration": 4.3
+  },
+  {
+    "text": "What was yesterday? Tuesday? Same",
+    "start": 690.598,
+    "duration": 3.6
+  },
+  {
+    "text": "Tuesday of the month, I believe.",
+    "start": 691.898,
+    "duration": 4.2
+  },
+  {
+    "text": ">> Well and you can get you can get in",
+    "start": 694.198,
+    "duration": 2.4
+  },
+  {
+    "text": "touch with them",
+    "start": 696.098,
+    "duration": 2.0
+  },
+  {
+    "text": ">> Is it every week?",
+    "start": 696.598,
+    "duration": 3.2
+  },
+  {
+    "text": ">> Every month. Once a month. But you can",
+    "start": 698.098,
+    "duration": 3.4
+  },
+  {
+    "text": "get in touch with them prior too and",
+    "start": 699.798,
+    "duration": 3.2
+  },
+  {
+    "text": "maybe have them get the information for",
+    "start": 701.498,
+    "duration": 2.1
+  },
+  {
+    "text": "you.",
+    "start": 702.998,
+    "duration": 1.2
+  },
+  {
+    "text": ">> Who is that?",
+    "start": 703.598,
+    "duration": 1.5
+  },
+  {
+    "text": ">> Parks Department.",
+    "start": 704.198,
+    "duration": 3.7
+  },
+  {
+    "text": ">> Okay. And then I'm again willing to do a",
+    "start": 705.098,
+    "duration": 4.1
+  },
+  {
+    "text": "pie chart.",
+    "start": 707.898,
+    "duration": 4.4
+  },
+  {
+    "text": ">> Let let them know how you can help them.",
+    "start": 709.198,
+    "duration": 4.0
+  },
+  {
+    "text": "If you need help.",
+    "start": 712.298,
+    "duration": 2.2
+  },
+  {
+    "text": ">> Okay.",
+    "start": 713.198,
+    "duration": 3.1
+  },
+  {
+    "text": ">> Um I just want to also the only other",
+    "start": 714.498,
+    "duration": 4.3
+  },
+  {
+    "text": "thing I would have to say is the total",
+    "start": 716.298,
+    "duration": 5.0
+  },
+  {
+    "text": "amount for expenditures this week is",
+    "start": 718.798,
+    "duration": 5.5
+  },
+  {
+    "text": "$612,213",
+    "start": 721.298,
+    "duration": 3.0
+  },
+  {
+    "text": "78 cents.",
+    "start": 725.398,
+    "duration": 3.3
+  },
+  {
+    "text": "Okay.",
+    "start": 727.698,
+    "duration": 2.6
+  },
+  {
+    "text": "I love it when Lacy and I both agree on",
+    "start": 728.698,
+    "duration": 3.0
+  },
+  {
+    "text": "the the amount so.",
+    "start": 730.298,
+    "duration": 3.4
+  },
+  {
+    "text": "Okay. Um",
+    "start": 731.698,
+    "duration": 2.601
+  },
+  {
+    "text": ">> I'll make a motion",
+    "start": 733.698,
+    "duration": 1.601
+  },
+  {
+    "text": ">> to approve. We we did already.",
+    "start": 734.299,
+    "duration": 2.1
+  },
+  {
+    "text": ">> do that [clears throat] already. Thank",
+    "start": 735.299,
+    "duration": 1.9
+  },
+  {
+    "text": "you.",
+    "start": 736.399,
+    "duration": 2.9
+  },
+  {
+    "text": "But we're we're we're just want to do it",
+    "start": 737.199,
+    "duration": 4.7
+  },
+  {
+    "text": "right. Um, all those in favor say aye.",
+    "start": 739.299,
+    "duration": 4.3
+  },
+  {
+    "text": "Aye. All opposed. Motion carried. Thank",
+    "start": 741.899,
+    "duration": 3.1
+  },
+  {
+    "text": "you very much, Matt.",
+    "start": 743.599,
+    "duration": 2.0
+  },
+  {
+    "text": "Um, we have a street [clears throat]",
+    "start": 744.999,
+    "duration": 3.3
+  },
+  {
+    "text": "closure application for the Muncie city",
+    "start": 745.599,
+    "duration": 5.8
+  },
+  {
+    "text": "of light light up Muncie. Um, and we",
+    "start": 748.299,
+    "duration": 4.1
+  },
+  {
+    "text": "have",
+    "start": 751.399,
+    "duration": 1.5
+  },
+  {
+    "text": ">> Hello.",
+    "start": 752.399,
+    "duration": 1.7
+  },
+  {
+    "text": ">> another Waggley here.",
+    "start": 752.899,
+    "duration": 4.6
+  },
+  {
+    "text": ">> Yeah, Sherrin Waggley. Um, I'm here for",
+    "start": 754.099,
+    "duration": 7.2
+  },
+  {
+    "text": "the street closure of for December 3rd",
+    "start": 757.499,
+    "duration": 7.3
+  },
+  {
+    "text": "for Light Up Muncie. Um, we did not",
+    "start": 761.299,
+    "duration": 8.6
+  },
+  {
+    "text": "close the road last year. Um,",
+    "start": 764.799,
+    "duration": 5.1
+  },
+  {
+    "text": "only closed it during the parade, and",
+    "start": 770.099,
+    "duration": 5.2
+  },
+  {
+    "text": "there ended up being so many people down",
+    "start": 772.499,
+    "duration": 6.1
+  },
+  {
+    "text": "around Canon Commons area that uh we",
+    "start": 775.299,
+    "duration": 5.5
+  },
+  {
+    "text": "just felt it was kind of unsafe with the",
+    "start": 778.599,
+    "duration": 4.6
+  },
+  {
+    "text": "road open. So this year we do want to",
+    "start": 780.799,
+    "duration": 6.0
+  },
+  {
+    "text": "close the road from I think it's Charles",
+    "start": 783.199,
+    "duration": 5.2
+  },
+  {
+    "text": "to",
+    "start": 786.799,
+    "duration": 3.9
+  },
+  {
+    "text": "the roundabout.",
+    "start": 788.399,
+    "duration": 3.9
+  },
+  {
+    "text": ">> Sure.",
+    "start": 790.699,
+    "duration": 2.2
+  },
+  {
+    "text": "Okay. I",
+    "start": 792.299,
+    "duration": 2.0
+  },
+  {
+    "text": ">> That would be 5:00 to 8:00.",
+    "start": 792.899,
+    "duration": 3.6
+  },
+  {
+    "text": ">> Safety is the number one thing, and I I",
+    "start": 794.299,
+    "duration": 4.1
+  },
+  {
+    "text": "remember that. It was",
+    "start": 796.499,
+    "duration": 3.3
+  },
+  {
+    "text": "It's a lot of people.",
+    "start": 798.399,
+    "duration": 1.8
+  },
+  {
+    "text": ">> Mhm.",
+    "start": 799.799,
+    "duration": 1.9
+  },
+  {
+    "text": ">> Yeah. Okay, thank you, Sherrin.",
+    "start": 800.199,
+    "duration": 3.8
+  },
+  {
+    "text": ">> Yeah, I I'll make a motion I'll make a",
+    "start": 801.699,
+    "duration": 3.3
+  },
+  {
+    "text": "motion to approve this.",
+    "start": 803.999,
+    "duration": 2.4
+  },
+  {
+    "text": ">> And I would second it. Do you have any",
+    "start": 804.999,
+    "duration": 3.4
+  },
+  {
+    "text": "comments or questions from the public?",
+    "start": 806.399,
+    "duration": 2.9
+  },
+  {
+    "text": "Thank you for bringing that to our",
+    "start": 808.399,
+    "duration": 1.5
+  },
+  {
+    "text": "attention and",
+    "start": 809.299,
+    "duration": 1.9
+  },
+  {
+    "text": ">> All right, thank you.",
+    "start": 809.899,
+    "duration": 4.6
+  },
+  {
+    "text": ">> Okay, all those in favor say aye. Aye.",
+    "start": 811.199,
+    "duration": 4.9
+  },
+  {
+    "text": "Motion carried. Thank you very much.",
+    "start": 814.499,
+    "duration": 2.9
+  },
+  {
+    "text": ">> Thank you. I hope we'll have a Board of",
+    "start": 816.099,
+    "duration": 3.6
+  },
+  {
+    "text": "Works float in the parade. Don't forget",
+    "start": 817.399,
+    "duration": 3.98
+  },
+  {
+    "text": "you guys can sign up.",
+    "start": 819.699,
+    "duration": 3.7
+  },
+  {
+    "text": "[laughter]",
+    "start": 821.379,
+    "duration": 2.02
+  },
+  {
+    "text": ">> Um, we have amendment to an order form",
+    "start": 824.099,
+    "duration": 6.0
+  },
+  {
+    "text": "Placer Labs Incorporated.",
+    "start": 825.899,
+    "duration": 4.2
+  },
+  {
+    "text": "I thought it would be Placard Labs, but",
+    "start": 831.499,
+    "duration": 2.3
+  },
+  {
+    "text": "it's Placer.",
+    "start": 833.199,
+    "duration": 4.1
+  },
+  {
+    "text": ">> It's Placer. Placer, yeah, Placer",
+    "start": 833.799,
+    "duration": 5.6
+  },
+  {
+    "text": "Labs. Um,",
+    "start": 837.299,
+    "duration": 3.7
+  },
+  {
+    "text": "originally they were called Placer AI,",
+    "start": 839.399,
+    "duration": 5.2
+  },
+  {
+    "text": "but this is we've had this since 2023,",
+    "start": 840.999,
+    "duration": 6.5
+  },
+  {
+    "text": "and it's it's a service that we as a",
+    "start": 844.599,
+    "duration": 5.7
+  },
+  {
+    "text": "city pay for through edit funds.",
+    "start": 847.499,
+    "duration": 4.9
+  },
+  {
+    "text": "Um, so it's appropriated already by the",
+    "start": 850.299,
+    "duration": 6.802
+  },
+  {
+    "text": "council. Um, and it provides through",
+    "start": 852.399,
+    "duration": 7.202
+  },
+  {
+    "text": "cell phone data, it gives attendance",
+    "start": 857.101,
+    "duration": 4.8
+  },
+  {
+    "text": "figures. And so it's used by downtown",
+    "start": 859.601,
+    "duration": 4.1
+  },
+  {
+    "text": "development, so that when they have",
+    "start": 861.901,
+    "duration": 3.9
+  },
+  {
+    "text": "events downtown, we use it when Canon",
+    "start": 863.701,
+    "duration": 5.0
+  },
+  {
+    "text": "Commons for this light up",
+    "start": 865.801,
+    "duration": 4.9
+  },
+  {
+    "text": "Christmas that we're doing.",
+    "start": 868.701,
+    "duration": 3.8
+  },
+  {
+    "text": "The Horizon Convention Center also",
+    "start": 870.701,
+    "duration": 4.3
+  },
+  {
+    "text": "utilizes the data and Destination",
+    "start": 872.501,
+    "duration": 3.7
+  },
+  {
+    "text": "Muncie.",
+    "start": 875.001,
+    "duration": 3.5
+  },
+  {
+    "text": "So all of those in addition to the city",
+    "start": 876.201,
+    "duration": 4.3
+  },
+  {
+    "text": "will utilize this data.",
+    "start": 878.501,
+    "duration": 5.0
+  },
+  {
+    "text": "And and it again, it gives attendance",
+    "start": 880.501,
+    "duration": 4.7
+  },
+  {
+    "text": "figures. We've used it for parks. We've",
+    "start": 883.501,
+    "duration": 4.3
+  },
+  {
+    "text": "used it for July 4th so that we know",
+    "start": 885.201,
+    "duration": 5.2
+  },
+  {
+    "text": "what is what's working, what's not",
+    "start": 887.801,
+    "duration": 4.4
+  },
+  {
+    "text": "working, what needs to be adjusted, and",
+    "start": 890.401,
+    "duration": 4.0
+  },
+  {
+    "text": "so forth. So it",
+    "start": 892.201,
+    "duration": 4.3
+  },
+  {
+    "text": "just and if you're there without a cell",
+    "start": 894.401,
+    "duration": 4.0
+  },
+  {
+    "text": "phone, then you're not counted. We don't",
+    "start": 896.501,
+    "duration": 3.6
+  },
+  {
+    "text": "know who the cell phones are. We just",
+    "start": 898.401,
+    "duration": 3.3
+  },
+  {
+    "text": "know that it just gives a number of",
+    "start": 900.101,
+    "duration": 3.7
+  },
+  {
+    "text": "people. And it will show where they go",
+    "start": 901.701,
+    "duration": 3.9
+  },
+  {
+    "text": "afterwards, so we can see how many",
+    "start": 903.801,
+    "duration": 3.3
+  },
+  {
+    "text": "people stopped at a restaurant either",
+    "start": 905.601,
+    "duration": 3.9
+  },
+  {
+    "text": "before or after events.",
+    "start": 907.101,
+    "duration": 5.0
+  },
+  {
+    "text": "So it provides good marketing data. And",
+    "start": 909.501,
+    "duration": 5.6
+  },
+  {
+    "text": "all retailers have this same service, so",
+    "start": 912.101,
+    "duration": 4.9
+  },
+  {
+    "text": "they're trying to see who's going where",
+    "start": 915.101,
+    "duration": 4.0
+  },
+  {
+    "text": "before and after going to Target, for",
+    "start": 917.001,
+    "duration": 4.0
+  },
+  {
+    "text": "example.",
+    "start": 919.101,
+    "duration": 3.9
+  },
+  {
+    "text": "So this just renews it another year, so",
+    "start": 921.001,
+    "duration": 5.4
+  },
+  {
+    "text": "it'll go through March of 28.",
+    "start": 923.001,
+    "duration": 5.1
+  },
+  {
+    "text": ">> Thank you.",
+    "start": 926.401,
+    "duration": 3.7
+  },
+  {
+    "text": "Do we have a motion to approve?",
+    "start": 928.101,
+    "duration": 5.7
+  },
+  {
+    "text": "Do we need one for edifunds?",
+    "start": 930.101,
+    "duration": 3.7
+  },
+  {
+    "text": "Yeah, let's let's we will. Let's just do",
+    "start": 935.001,
+    "duration": 2.9
+  },
+  {
+    "text": "it.",
+    "start": 937.001,
+    "duration": 2.3
+  },
+  {
+    "text": "Yeah, I'll make a motion to approve.",
+    "start": 937.901,
+    "duration": 3.0
+  },
+  {
+    "text": ">> And I would second it. Any comments or",
+    "start": 939.301,
+    "duration": 3.5
+  },
+  {
+    "text": "questions on this? Mr. Yenser.",
+    "start": 940.901,
+    "duration": 4.1
+  },
+  {
+    "text": ">> Yeah,",
+    "start": 942.801,
+    "duration": 2.2
+  },
+  {
+    "text": "I didn't hear the",
+    "start": 945.301,
+    "duration": 5.7
+  },
+  {
+    "text": "how you track cell phones. Is this",
+    "start": 948.201,
+    "duration": 6.3
+  },
+  {
+    "text": "software or some other",
+    "start": 951.001,
+    "duration": 6.9
+  },
+  {
+    "text": "data gathering device?",
+    "start": 954.501,
+    "duration": 3.4
+  },
+  {
+    "text": "And the cost, of course.",
+    "start": 958.901,
+    "duration": 7.4
+  },
+  {
+    "text": ">> Well, I think the the the annual fee, so",
+    "start": 962.901,
+    "duration": 6.7
+  },
+  {
+    "text": "it's is $38,579.",
+    "start": 966.301,
+    "duration": 5.5
+  },
+  {
+    "text": "And it's a program where we tell them",
+    "start": 969.601,
+    "duration": 4.1
+  },
+  {
+    "text": "what area",
+    "start": 971.801,
+    "duration": 4.4
+  },
+  {
+    "text": "and they will give us that data.",
+    "start": 973.701,
+    "duration": 3.6
+  },
+  {
+    "text": ">> I I do",
+    "start": 976.201,
+    "duration": 2.401
+  },
+  {
+    "text": "I do have a question unless if you're",
+    "start": 977.301,
+    "duration": 1.701
+  },
+  {
+    "text": "done.",
+    "start": 978.602,
+    "duration": 1.9
+  },
+  {
+    "text": ">> And that",
+    "start": 979.002,
+    "duration": 2.4
+  },
+  {
+    "text": "and that's",
+    "start": 980.502,
+    "duration": 3.8
+  },
+  {
+    "text": "done by how? Software or some other",
+    "start": 981.402,
+    "duration": 3.7
+  },
+  {
+    "text": "device?",
+    "start": 984.302,
+    "duration": 3.1
+  },
+  {
+    "text": ">> It's done by they they are able to see",
+    "start": 985.102,
+    "duration": 4.7
+  },
+  {
+    "text": "how many like they could if we asked",
+    "start": 987.402,
+    "duration": 4.4
+  },
+  {
+    "text": "what is going on in City Hall right now,",
+    "start": 989.802,
+    "duration": 3.6
+  },
+  {
+    "text": "they could tell how many people with",
+    "start": 991.802,
+    "duration": 2.8
+  },
+  {
+    "text": "cell phones are here.",
+    "start": 993.402,
+    "duration": 3.0
+  },
+  {
+    "text": ">> Oh, so they have that ability.",
+    "start": 994.602,
+    "duration": 3.5
+  },
+  {
+    "text": ">> Oh yeah.",
+    "start": 996.402,
+    "duration": 2.9
+  },
+  {
+    "text": ">> Big brother's always watching.",
+    "start": 998.102,
+    "duration": 2.1
+  },
+  {
+    "text": ">> Oh, that's always",
+    "start": 999.302,
+    "duration": 2.7
+  },
+  {
+    "text": ">> it's not a big brother. That's a private",
+    "start": 1000.202,
+    "duration": 2.3
+  },
+  {
+    "text": "company.",
+    "start": 1002.002,
+    "duration": 2.2
+  },
+  {
+    "text": ">> Little brother?",
+    "start": 1002.502,
+    "duration": 3.2
+  },
+  {
+    "text": ">> I don't know what you have to Google.",
+    "start": 1004.202,
+    "duration": 4.4
+  },
+  {
+    "text": ">> Um so I the when I read through this a",
+    "start": 1005.702,
+    "duration": 5.1
+  },
+  {
+    "text": "little bit it it",
+    "start": 1008.602,
+    "duration": 4.5
+  },
+  {
+    "text": "I could be wrong, but is there a out of",
+    "start": 1010.802,
+    "duration": 4.8
+  },
+  {
+    "text": "the contract? Like is there a end date",
+    "start": 1013.102,
+    "duration": 3.3
+  },
+  {
+    "text": "or is it just",
+    "start": 1015.602,
+    "duration": 4.8
+  },
+  {
+    "text": ">> Yeah, no it the the end date is",
+    "start": 1016.402,
+    "duration": 6.5
+  },
+  {
+    "text": "March 21st of 28",
+    "start": 1020.402,
+    "duration": 3.5
+  },
+  {
+    "text": "if we don't renew it.",
+    "start": 1022.902,
+    "duration": 1.7
+  },
+  {
+    "text": ">> renewal.",
+    "start": 1023.902,
+    "duration": 2.0
+  },
+  {
+    "text": ">> It's a yearly renewal.",
+    "start": 1024.602,
+    "duration": 4.3
+  },
+  {
+    "text": ">> Okay. And then you mentioned a number of",
+    "start": 1025.902,
+    "duration": 4.9
+  },
+  {
+    "text": "other",
+    "start": 1028.902,
+    "duration": 3.4
+  },
+  {
+    "text": "when you mentioned the other individuals",
+    "start": 1030.802,
+    "duration": 3.3
+  },
+  {
+    "text": "that use the software",
+    "start": 1032.302,
+    "duration": 3.5
+  },
+  {
+    "text": ">> They don't use the software. If they",
+    "start": 1034.102,
+    "duration": 3.8
+  },
+  {
+    "text": "want to know what happened they we're",
+    "start": 1035.802,
+    "duration": 3.699
+  },
+  {
+    "text": "the only ones that are allowed to use",
+    "start": 1037.902,
+    "duration": 2.2
+  },
+  {
+    "text": "the software.",
+    "start": 1039.501,
+    "duration": 1.401
+  },
+  {
+    "text": ">> Okay.",
+    "start": 1040.102,
+    "duration": 2.7
+  },
+  {
+    "text": ">> So if if they want to know how many",
+    "start": 1040.902,
+    "duration": 4.5
+  },
+  {
+    "text": "people showed up downtown then we can",
+    "start": 1042.802,
+    "duration": 3.6
+  },
+  {
+    "text": ">> You guys kind of share that with",
+    "start": 1045.402,
+    "duration": 3.0
+  },
+  {
+    "text": ">> We will get that information for them.",
+    "start": 1046.402,
+    "duration": 2.9
+  },
+  {
+    "text": ">> Okay.",
+    "start": 1048.402,
+    "duration": 1.3
+  },
+  {
+    "text": "All right.",
+    "start": 1049.302,
+    "duration": 0.8
+  },
+  {
+    "text": ">> Yep.",
+    "start": 1049.702,
+    "duration": 1.1
+  },
+  {
+    "text": ">> Thank you.",
+    "start": 1050.102,
+    "duration": 1.0
+  },
+  {
+    "text": ">> Yep.",
+    "start": 1050.802,
+    "duration": 1.5
+  },
+  {
+    "text": ">> Okay.",
+    "start": 1051.102,
+    "duration": 2.6
+  },
+  {
+    "text": ">> Yep, we don't share",
+    "start": 1052.302,
+    "duration": 3.8
+  },
+  {
+    "text": "that data. I mean we we get them the",
+    "start": 1053.702,
+    "duration": 4.8
+  },
+  {
+    "text": "data, but we don't let them use it as",
+    "start": 1056.102,
+    "duration": 3.6
+  },
+  {
+    "text": "our software.",
+    "start": 1058.502,
+    "duration": 3.2
+  },
+  {
+    "text": ">> My the reason why I asked about other",
+    "start": 1059.702,
+    "duration": 4.8
+  },
+  {
+    "text": "individuals is because but this is",
+    "start": 1061.702,
+    "duration": 4.2
+  },
+  {
+    "text": "I'm just giving the reasoning why. It's",
+    "start": 1064.502,
+    "duration": 3.1
+  },
+  {
+    "text": "because I was wondering was there a a",
+    "start": 1065.902,
+    "duration": 4.5
+  },
+  {
+    "text": "cost sharing method for the other",
+    "start": 1067.602,
+    "duration": 4.2
+  },
+  {
+    "text": "individuals who wanted to use the",
+    "start": 1070.402,
+    "duration": 4.1
+  },
+  {
+    "text": "software to alleviate some of the costs",
+    "start": 1071.802,
+    "duration": 4.3
+  },
+  {
+    "text": "to the city. That's the reason why I",
+    "start": 1074.502,
+    "duration": 3.7
+  },
+  {
+    "text": "asked the question. Not that information",
+    "start": 1076.102,
+    "duration": 3.8
+  },
+  {
+    "text": "would be shared that they",
+    "start": 1078.202,
+    "duration": 4.0
+  },
+  {
+    "text": "shouldn't get or private information. I",
+    "start": 1079.902,
+    "duration": 3.7
+  },
+  {
+    "text": "was just wondering how to reduce the",
+    "start": 1082.202,
+    "duration": 3.3
+  },
+  {
+    "text": "cost. That's the only reason why I asked",
+    "start": 1083.602,
+    "duration": 2.8
+  },
+  {
+    "text": "the question.",
+    "start": 1085.502,
+    "duration": 3.3
+  },
+  {
+    "text": ">> No, I mean we've we've discussed that",
+    "start": 1086.402,
+    "duration": 4.7
+  },
+  {
+    "text": "and",
+    "start": 1088.802,
+    "duration": 4.9
+  },
+  {
+    "text": "I found that the discussions were not",
+    "start": 1091.102,
+    "duration": 5.2
+  },
+  {
+    "text": "timely and therefore",
+    "start": 1093.702,
+    "duration": 4.1
+  },
+  {
+    "text": "when you have people when you get money",
+    "start": 1096.302,
+    "duration": 3.001
+  },
+  {
+    "text": "involved sometimes",
+    "start": 1097.802,
+    "duration": 2.3
+  },
+  {
+    "text": "uh",
+    "start": 1099.303,
+    "duration": 3.7
+  },
+  {
+    "text": "take their time and you know we needed",
+    "start": 1100.102,
+    "duration": 5.701
+  },
+  {
+    "text": "to know what, how many people attended",
+    "start": 1103.003,
+    "duration": 5.5
+  },
+  {
+    "text": "uh the April event. And so we just went",
+    "start": 1105.803,
+    "duration": 5.2
+  },
+  {
+    "text": "ahead and and and edit has paid for this",
+    "start": 1108.503,
+    "duration": 3.5
+  },
+  {
+    "text": "since 23",
+    "start": 1111.003,
+    "duration": 1.5
+  },
+  {
+    "text": ">> Okay.",
+    "start": 1112.003,
+    "duration": 2.1
+  },
+  {
+    "text": ">> and will continue to do so",
+    "start": 1112.503,
+    "duration": 2.1
+  },
+  {
+    "text": ">> Thank you.",
+    "start": 1114.103,
+    "duration": 1.9
+  },
+  {
+    "text": ">> as long as I'm here at least.",
+    "start": 1114.603,
+    "duration": 3.9
+  },
+  {
+    "text": ">> Okay. Okay. Thank you. Hey,",
+    "start": 1116.003,
+    "duration": 4.9
+  },
+  {
+    "text": "um we've had um second motion and a",
+    "start": 1118.503,
+    "duration": 5.0
+  },
+  {
+    "text": "second public comment. Um all those in",
+    "start": 1120.903,
+    "duration": 3.6
+  },
+  {
+    "text": "favor say aye.",
+    "start": 1123.503,
+    "duration": 1.2
+  },
+  {
+    "text": ">> Aye.",
+    "start": 1124.503,
+    "duration": 2.5
+  },
+  {
+    "text": ">> Aye. All oppose. Motion carried.",
+    "start": 1124.703,
+    "duration": 5.2
+  },
+  {
+    "text": "We do have um two residential handicap",
+    "start": 1127.003,
+    "duration": 4.9
+  },
+  {
+    "text": "parking space renewal one of renewal and",
+    "start": 1129.903,
+    "duration": 3.5
+  },
+  {
+    "text": "one an application. Do we have anybody",
+    "start": 1131.903,
+    "duration": 3.4
+  },
+  {
+    "text": "here for that?",
+    "start": 1133.403,
+    "duration": 3.2
+  },
+  {
+    "text": "Um",
+    "start": 1135.303,
+    "duration": 2.7
+  },
+  {
+    "text": ">> I don't believe anyone was going to be.",
+    "start": 1136.603,
+    "duration": 2.7
+  },
+  {
+    "text": ">> Yeah, and that and that's fine. We just",
+    "start": 1138.003,
+    "duration": 3.6
+  },
+  {
+    "text": "wanted to make sure um we have one for",
+    "start": 1139.303,
+    "duration": 3.4
+  },
+  {
+    "text": "um",
+    "start": 1141.603,
+    "duration": 3.8
+  },
+  {
+    "text": "a renewal for 1316 West Gilbert",
+    "start": 1142.703,
+    "duration": 5.8
+  },
+  {
+    "text": "and then one uh handicap parking space",
+    "start": 1145.403,
+    "duration": 6.5
+  },
+  {
+    "text": "application for 815 South Beacon Street.",
+    "start": 1148.503,
+    "duration": 5.2
+  },
+  {
+    "text": "Um",
+    "start": 1151.903,
+    "duration": 5.0
+  },
+  {
+    "text": "one is a Patricia Crane is the renew",
+    "start": 1153.703,
+    "duration": 5.8
+  },
+  {
+    "text": "school a renewal, excuse me. And then",
+    "start": 1156.903,
+    "duration": 5.7
+  },
+  {
+    "text": "Sandra Billings um Sandra Billings",
+    "start": 1159.503,
+    "duration": 5.1
+  },
+  {
+    "text": "um would be the new one. Um their",
+    "start": 1162.603,
+    "duration": 3.7
+  },
+  {
+    "text": "paperwork looks in order and it's been",
+    "start": 1164.603,
+    "duration": 4.1
+  },
+  {
+    "text": "approved by the appropriate parties. All",
+    "start": 1166.303,
+    "duration": 4.2
+  },
+  {
+    "text": "I would do is ask for motion to approve",
+    "start": 1168.703,
+    "duration": 2.0
+  },
+  {
+    "text": "them both.",
+    "start": 1170.503,
+    "duration": 1.4
+  },
+  {
+    "text": ">> motion to approve them both.",
+    "start": 1170.703,
+    "duration": 3.0
+  },
+  {
+    "text": ">> For both um and I would second it. Any",
+    "start": 1171.903,
+    "duration": 3.6
+  },
+  {
+    "text": "comments or questions?",
+    "start": 1173.703,
+    "duration": 2.6
+  },
+  {
+    "text": "Okay.",
+    "start": 1175.503,
+    "duration": 2.8
+  },
+  {
+    "text": "Having done all those in favor say aye.",
+    "start": 1176.303,
+    "duration": 2.5
+  },
+  {
+    "text": ">> Aye.",
+    "start": 1178.303,
+    "duration": 3.1
+  },
+  {
+    "text": ">> All oppose. Thank you very much.",
+    "start": 1178.803,
+    "duration": 4.1
+  },
+  {
+    "text": "And then our final order of business is",
+    "start": 1181.403,
+    "duration": 3.0
+  },
+  {
+    "text": "the Office of Community Development",
+    "start": 1182.903,
+    "duration": 4.7
+  },
+  {
+    "text": "change order for 719 South or West",
+    "start": 1184.403,
+    "duration": 5.8
+  },
+  {
+    "text": "Charles a demo.",
+    "start": 1187.603,
+    "duration": 4.2
+  },
+  {
+    "text": "And we've got",
+    "start": 1190.203,
+    "duration": 2.2
+  },
+  {
+    "text": "Graxton here.",
+    "start": 1191.803,
+    "duration": 3.4
+  },
+  {
+    "text": ">> Graxton Caseman Community Development.",
+    "start": 1192.403,
+    "duration": 3.9
+  },
+  {
+    "text": "Um I'm just going to read this little",
+    "start": 1195.203,
+    "duration": 3.4
+  },
+  {
+    "text": "summary that's on the change order.",
+    "start": 1196.303,
+    "duration": 4.3
+  },
+  {
+    "text": "Uh this change order covers additional",
+    "start": 1198.603,
+    "duration": 4.2
+  },
+  {
+    "text": "demolition costs resulting from",
+    "start": 1200.603,
+    "duration": 4.9
+  },
+  {
+    "text": "archaeological discoveries coordination",
+    "start": 1202.803,
+    "duration": 5.2
+  },
+  {
+    "text": "with the project archaeologist",
+    "start": 1205.503,
+    "duration": 4.6
+  },
+  {
+    "text": "and effects of the catastrophic August",
+    "start": 1208.003,
+    "duration": 3.3
+  },
+  {
+    "text": "flood.",
+    "start": 1210.103,
+    "duration": 3.6
+  },
+  {
+    "text": "Flood water remained in the excavation",
+    "start": 1211.303,
+    "duration": 4.6
+  },
+  {
+    "text": "or the hole where they were tearing the",
+    "start": 1213.703,
+    "duration": 5.0
+  },
+  {
+    "text": "house down and uh taking the basement",
+    "start": 1215.903,
+    "duration": 5.6
+  },
+  {
+    "text": "out filled up with water",
+    "start": 1218.703,
+    "duration": 5.902
+  },
+  {
+    "text": "from the flood in August uh requiring",
+    "start": 1221.503,
+    "duration": 5.502
+  },
+  {
+    "text": "dewatering by vac trucks, removal of",
+    "start": 1224.605,
+    "duration": 4.9
+  },
+  {
+    "text": "additional unsuitable fill",
+    "start": 1227.005,
+    "duration": 4.9
+  },
+  {
+    "text": "and replacement with compacted fill.",
+    "start": 1229.505,
+    "duration": 5.0
+  },
+  {
+    "text": "Following the heavy rains uh cobblestone",
+    "start": 1231.905,
+    "duration": 5.4
+  },
+  {
+    "text": "drive from the street was also necessary",
+    "start": 1234.505,
+    "duration": 4.8
+  },
+  {
+    "text": "to provide equipment access and prevent",
+    "start": 1237.305,
+    "duration": 3.8
+  },
+  {
+    "text": "heavy equipment from sinking into the",
+    "start": 1239.305,
+    "duration": 3.6
+  },
+  {
+    "text": "saturated soil.",
+    "start": 1241.105,
+    "duration": 6.7
+  },
+  {
+    "text": "Um the original contract was 72,300",
+    "start": 1242.905,
+    "duration": 9.1
+  },
+  {
+    "text": "the change order is for 26,910",
+    "start": 1247.805,
+    "duration": 6.4
+  },
+  {
+    "text": "the revised contract amount",
+    "start": 1252.005,
+    "duration": 5.2
+  },
+  {
+    "text": "99,210",
+    "start": 1254.205,
+    "duration": 7.8
+  },
+  {
+    "text": "Um the quantities you can see for the um",
+    "start": 1257.205,
+    "duration": 6.9
+  },
+  {
+    "text": "oh also we thought there were",
+    "start": 1262.005,
+    "duration": 3.9
+  },
+  {
+    "text": "underground oil tanks there. One of the",
+    "start": 1264.105,
+    "duration": 3.6
+  },
+  {
+    "text": "environmental studies indicated that",
+    "start": 1265.905,
+    "duration": 4.3
+  },
+  {
+    "text": "there were. There ended up not being any",
+    "start": 1267.705,
+    "duration": 4.2
+  },
+  {
+    "text": "tanks there.",
+    "start": 1270.205,
+    "duration": 4.5
+  },
+  {
+    "text": "Uh so um",
+    "start": 1271.905,
+    "duration": 5.4
+  },
+  {
+    "text": "there was a deduction for that.",
+    "start": 1274.705,
+    "duration": 4.6
+  },
+  {
+    "text": "Um and then the other various quantities",
+    "start": 1277.305,
+    "duration": 3.8
+  },
+  {
+    "text": "and unit prices",
+    "start": 1279.305,
+    "duration": 4.3
+  },
+  {
+    "text": "are [clears throat] on the change order.",
+    "start": 1281.105,
+    "duration": 3.4
+  },
+  {
+    "text": ">> And this comes out of community",
+    "start": 1283.605,
+    "duration": 1.9
+  },
+  {
+    "text": "development funds.",
+    "start": 1284.505,
+    "duration": 1.8
+  },
+  {
+    "text": ">> Yes.",
+    "start": 1285.505,
+    "duration": 2.0
+  },
+  {
+    "text": ">> Okay.",
+    "start": 1286.305,
+    "duration": 1.9
+  },
+  {
+    "text": "Thank you.",
+    "start": 1287.505,
+    "duration": 3.0
+  },
+  {
+    "text": ">> And just FYI the archaeolog arch",
+    "start": 1288.205,
+    "duration": 3.7
+  },
+  {
+    "text": "archaeological discoveries were",
+    "start": 1290.505,
+    "duration": 4.0
+  },
+  {
+    "text": "cisterns.",
+    "start": 1291.905,
+    "duration": 3.7
+  },
+  {
+    "text": ">> Oh.",
+    "start": 1294.505,
+    "duration": 3.3
+  },
+  {
+    "text": ">> There were four or five cisterns on the",
+    "start": 1295.605,
+    "duration": 3.2
+  },
+  {
+    "text": "property and",
+    "start": 1297.805,
+    "duration": 1.5
+  },
+  {
+    "text": ">> our",
+    "start": 1298.805,
+    "duration": 3.5
+  },
+  {
+    "text": ">> the archaeologists were",
+    "start": 1299.305,
+    "duration": 4.7
+  },
+  {
+    "text": "interested in those.",
+    "start": 1302.305,
+    "duration": 3.7
+  },
+  {
+    "text": ">> Some year they're going to go",
+    "start": 1304.005,
+    "duration": 3.3
+  },
+  {
+    "text": "we found cisterns there.",
+    "start": 1306.005,
+    "duration": 2.5
+  },
+  {
+    "text": ">> Right.",
+    "start": 1307.305,
+    "duration": 2.7
+  },
+  {
+    "text": "Right. So",
+    "start": 1308.505,
+    "duration": 3.0
+  },
+  {
+    "text": "we're just doing what we agreed to do",
+    "start": 1310.005,
+    "duration": 3.3
+  },
+  {
+    "text": "with the state historic preservation",
+    "start": 1311.505,
+    "duration": 3.6
+  },
+  {
+    "text": "people. So",
+    "start": 1313.305,
+    "duration": 3.0
+  },
+  {
+    "text": ">> Do we have a motion to approve?",
+    "start": 1315.105,
+    "duration": 3.7
+  },
+  {
+    "text": ">> I make a motion to approve this",
+    "start": 1316.305,
+    "duration": 3.2
+  },
+  {
+    "text": "change order.",
+    "start": 1318.805,
+    "duration": 3.1
+  },
+  {
+    "text": ">> Any comments or questions?",
+    "start": 1319.505,
+    "duration": 4.2
+  },
+  {
+    "text": "Having none all those in favor say aye.",
+    "start": 1321.905,
+    "duration": 2.3
+  },
+  {
+    "text": ">> Aye. [clears throat]",
+    "start": 1323.705,
+    "duration": 1.8
+  },
+  {
+    "text": ">> All opposed? Okay.",
+    "start": 1324.205,
+    "duration": 2.1
+  },
+  {
+    "text": ">> Thank you.",
+    "start": 1325.505,
+    "duration": 2.3
+  },
+  {
+    "text": ">> Um any other comments or questions from",
+    "start": 1326.305,
+    "duration": 3.7
+  },
+  {
+    "text": "the public?",
+    "start": 1327.805,
+    "duration": 5.8
+  },
+  {
+    "text": "Having none this meeting is adjourned.",
+    "start": 1330.005,
+    "duration": 3.6
+  },
+  {
+    "text": ">> We",
+    "start": 1343.606,
+    "duration": 2.1
+  }
+]
