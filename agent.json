@@ -1,6 +1,15 @@
 {
   "name": "CivicRecord YouTube ingestion",
-  "version": 1,
+  "version": 2,
+  "ingestion": {
+    "minYear": 2026,
+    "batchSize": 5,
+    "order": "newest-first",
+    "channelIndex": "muncie-channel.json",
+    "summaryPath": "summaries/{youtubeId}.json",
+    "yearOverrides": {"MgFvNVG-Bhs": 2026, "Cz_HDYuOj8I": 2026, "9HwbVsVHiB0": 2026},
+    "instructions": ["Use the recording year; confirm missing years using official stream metadata. Preserve earlier files without backfilling them.","Fetch serially. Stop the batch on an IP block or rate limit and preserve partial progress.","Validate both transcript and summary JSON files against the recording before marking it available. With publishing authorization, commit and verify each batch before continuing."]
+  },
   "baseUrl": "https://civicrecord.org/",
   "state": "Indiana",
   "jurisdictions": ["county", "township", "city"],
