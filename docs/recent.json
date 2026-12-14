@@ -270,5 +270,53 @@
     "runtime": "04:36",
     "topicCount": 3,
     "transcript": true
+  },
+  {
+    "youtubeId": "u1Hbq57QIu4",
+    "title": "Muncie Sanitary District",
+    "summary": "The district outlines grease disposal and leaf collection, then discusses equipment used for stormwater and grounds maintenance.",
+    "date": "2026-11-12",
+    "path": "indiana/delaware/city/muncie/sanitary-district/2026-11-12/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Sanitary District",
+    "jurisdiction": "city",
+    "displayDate": "Nov 12, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "13:56",
+    "topicCount": 5,
+    "transcript": true
+  },
+  {
+    "youtubeId": "-GuOiqbVDPc",
+    "title": "Muncie Board of Public Works and Safety",
+    "summary": "The board considers a local public works agreement with INDOT. The city engineer explains how state and federal review affects the proposed project schedule.",
+    "date": "2026-11-12",
+    "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-11-12/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Board of Public Works and Safety",
+    "jurisdiction": "city",
+    "displayDate": "Nov 12, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "16:50",
+    "topicCount": 3,
+    "transcript": true
+  },
+  {
+    "youtubeId": "XCa1ZoXc_Jg",
+    "title": "Muncie Board of Public Works and Safety",
+    "summary": "A question about a Flock camera installation and service charge leads to discussion of how the expense was classified in the city’s claims.",
+    "date": "2026-11-04",
+    "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-11-04/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Board of Public Works and Safety",
+    "jurisdiction": "city",
+    "displayDate": "Nov 04, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "11:35",
+    "topicCount": 3,
+    "transcript": true
   }
 ]
