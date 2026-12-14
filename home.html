@@ -1,0 +1,39 @@
+<main>
+<section class="intro"><div><div class="kicker">Indiana &nbsp; / &nbsp; Public meetings</div>
+<h1>Local government,<br><i>on the record.</i></h1>
+<p>Find a meeting, jump to a discussion and follow the transcript alongside the original recording.</p></div>
+<svg aria-hidden="true" viewBox="0 0 340 200" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="211" cy="89" r="72" fill="#f6c777" stroke="none"/><path d="M23 172h293M46 161h245M61 150h214M73 138V78h188v60M65 78h204v-9L167 19 65 69zM94 68l73-36 73 36zM61 90h211M61 139h211M89 90v49m14 0V90m29 0v49m14 0V90m37 0v49m14 0V90m29 0v49m14 0V90"/><circle cx="167" cy="53" r="7"/><path d="M5 117h20l6-11 7 22 8-36 7 25h19m190 0h12l7-14 6 30 8-48 7 32h33"/></svg></section>
+<section class="archive"><div class="heading"><h2 id="heading">Recent meetings</h2><output aria-live="polite" id="count"></output></div>
+<form id="filters"><input type="search" placeholder="Search meetings or topics" aria-label="Search meetings or topics"><select id="county" aria-label="County"><option value="">All counties</option></select><select id="level" aria-label="Government type"><option value="">All types</option><option value="county">County</option><option value="township">Township</option><option value="city">City</option></select><select id="place" aria-label="Place"><option value="">All places</option></select><select id="body" aria-label="Governing body"><option value="">All bodies</option></select><input aria-label="Meeting date" type="date"><button type="reset">Clear</button></form>
+<div id="meetings">{{cards}}</div><button id="more" hidden>View all meetings</button></section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const legacy=new URLSearchParams(location.search).get('video');
+async function start(){
+ const recent=await fetch('recent.json').then(r=>r.json());
+ const all=await fetch('archive.json').then(r=>r.json());
+ if(legacy||/^#\d+$/.test(location.hash)){
+  const r=all.find(r=>r.youtubeId===(legacy||document.body.dataset.video));
+  if(r){const t=Number(new URLSearchParams(location.search).get('t')||location.hash.slice(1));location.replace(r.chapters.find(c=>c.start===t)?.path||r.path+(t?'?t='+t:''));return}
+ }
+ for(const key of ['county','place','body'])for(const value of [...new Set(all.map(r=>r[key]))].sort())$('#'+key).add(new Option(value+(key==='county'?' County':''),value));
+ let expanded=false;
+ function show(){
+  const q=$('[type=search]').value.trim().toLowerCase(),day=$('[type=date]').value;
+  const filtered=q||day||$('#level').value||$('#county').value||$('#place').value||$('#body').value;
+  const rows=filtered||expanded?all.filter(r=>(!day||r.date===day)&&['county','place','body'].every(k=>!$('#'+k).value||$('#'+k).value===r[k])&&(!$('#level').value||$('#level').value===r.jurisdiction)&&(!q||[r.title,r.summary,r.place,r.county,...r.chapters.map(c=>c.title)].join(' ').toLowerCase().includes(q))):recent;
+  $('#heading').textContent=filtered?'Matching meetings':expanded?'All meetings':'Recent meetings';$('#count').textContent=rows.length+(rows.length===1?' meeting':' meetings');$('#more').hidden=!!filtered||expanded||recent.length===all.length;
+  const list=$('#meetings');list.replaceChildren();
+  if(!rows.length)list.textContent='No meetings here yet. Clear the filters to see all available recordings.';
+  for(const r of rows){const a=document.createElement('a');a.className='card';a.href=r.path;
+   a.innerHTML='<time></time><div><small></small><h3></h3><p></p><span></span></div><strong aria-hidden="true">↗</strong>';
+   const match=q&&r.chapters?.find(c=>c.title.toLowerCase().includes(q));if(match)a.href=match.path;
+   const values=[r.displayDate,r.location,r.title,match?'Topic: '+match.title:r.summary,r.runtime+'  ·  '+r.topicCount+' topics'+(r.transcript?'  ·  Transcript':'')];
+   a.querySelectorAll('time,small,h3,p,span').forEach((e,i)=>e.textContent=values[i]);list.append(a);
+  }
+ }
+ $('#filters').onsubmit=e=>e.preventDefault();$('#filters').oninput=show;$('#filters').onreset=()=>{expanded=false;setTimeout(show)};$('#more').onclick=()=>{expanded=true;show()};show();
+}
+start().catch(()=>{$('#filters').hidden=true;$('#count').textContent='Showing saved listings'});
+</script>
