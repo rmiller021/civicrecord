@@ -1,5 +1,37 @@
 [
   {
+    "youtubeId": "lmfqFxkmQ3s",
+    "title": "Muncie Fire Merit Commission",
+    "summary": "The commission considers fire department promotions, including a lieutenant vacancy created by a captain’s promotion, and discusses probationary appointments.",
+    "date": "2026-12-10",
+    "path": "indiana/delaware/city/muncie/fire-merit-commission/2026-12-10/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Fire Merit Commission",
+    "jurisdiction": "city",
+    "displayDate": "Dec 10, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "20:41",
+    "topicCount": 5,
+    "transcript": true
+  },
+  {
+    "youtubeId": "AxT4WpizgRE",
+    "title": "Muncie Unsafe Building Hearings",
+    "summary": "Officials review individual properties, asking which exterior repairs are complete and when owners can schedule interior and electrical inspections.",
+    "date": "2026-12-10",
+    "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Unsafe Building Hearings",
+    "jurisdiction": "city",
+    "displayDate": "Dec 10, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "2:20:45",
+    "topicCount": 9,
+    "transcript": true
+  },
+  {
     "youtubeId": "7CVmVQZgxCk",
     "title": "Muncie Board of Public Works and Safety",
     "summary": "The board reviews city spending, discusses stormwater drainage and hears a request for preventive street maintenance.",
@@ -16,6 +48,22 @@
     "transcript": true
   },
   {
+    "youtubeId": "tmppr166yz8",
+    "title": "Muncie Sanitary District",
+    "summary": "The district considers plant improvements under its long-term control plan and discusses using generators at the water pollution control facility to ease peak demand on the electrical grid.",
+    "date": "2026-12-09",
+    "path": "indiana/delaware/city/muncie/sanitary-district/2026-12-09/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Sanitary District",
+    "jurisdiction": "city",
+    "displayDate": "Dec 09, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "16:30",
+    "topicCount": 5,
+    "transcript": true
+  },
+  {
     "youtubeId": "0lK19RtSsxI",
     "title": "Muncie City Council",
     "summary": "Council sends surveillance rules to committee and debates employee pay, housing and data centers.",
@@ -29,6 +77,38 @@
     "location": "Delaware County  /  City of Muncie",
     "runtime": "3:24:10",
     "topicCount": 34,
+    "transcript": true
+  },
+  {
+    "youtubeId": "ps_ZM-0sZEM",
+    "title": "Muncie Police Merit Commission",
+    "summary": "The commission considers conditional appointments for two Ball State interns pending psychological testing and discusses police promotional testing.",
+    "date": "2026-12-03",
+    "path": "indiana/delaware/city/muncie/police-merit-commission/2026-12-03/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Police Merit Commission",
+    "jurisdiction": "city",
+    "displayDate": "Dec 03, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "06:00",
+    "topicCount": 3,
+    "transcript": true
+  },
+  {
+    "youtubeId": "LoixTqkM1KY",
+    "title": "Muncie Board of Public Works and Safety",
+    "summary": "Speakers discuss opioid education, how substance use affects young people and the role of medication-assisted treatment. The board also hears questions about records software.",
+    "date": "2026-12-02",
+    "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-12-02/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Board of Public Works and Safety",
+    "jurisdiction": "city",
+    "displayDate": "Dec 02, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "25:30",
+    "topicCount": 5,
     "transcript": true
   }
 ]

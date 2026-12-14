@@ -1,5 +1,111 @@
 [
   {
+    "youtubeId": "lmfqFxkmQ3s",
+    "title": "Muncie Fire Merit Commission",
+    "summary": "The commission considers fire department promotions, including a lieutenant vacancy created by a captain’s promotion, and discusses probationary appointments.",
+    "date": "2026-12-10",
+    "path": "indiana/delaware/city/muncie/fire-merit-commission/2026-12-10/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Fire Merit Commission",
+    "jurisdiction": "city",
+    "displayDate": "Dec 10, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "20:41",
+    "topicCount": 5,
+    "transcript": true,
+    "chapters": [
+      {
+        "title": "Call to order",
+        "path": "indiana/delaware/city/muncie/fire-merit-commission/2026-12-10/call-to-order/",
+        "start": 144
+      },
+      {
+        "title": "Disciplinary probation",
+        "path": "indiana/delaware/city/muncie/fire-merit-commission/2026-12-10/disciplinary-probation/",
+        "start": 275
+      },
+      {
+        "title": "Captain promotion",
+        "path": "indiana/delaware/city/muncie/fire-merit-commission/2026-12-10/captain-promotion/",
+        "start": 508
+      },
+      {
+        "title": "Lieutenant vacancy",
+        "path": "indiana/delaware/city/muncie/fire-merit-commission/2026-12-10/lieutenant-vacancy/",
+        "start": 637
+      },
+      {
+        "title": "Conditional job offers",
+        "path": "indiana/delaware/city/muncie/fire-merit-commission/2026-12-10/conditional-job-offers/",
+        "start": 850
+      }
+    ]
+  },
+  {
+    "youtubeId": "AxT4WpizgRE",
+    "title": "Muncie Unsafe Building Hearings",
+    "summary": "Officials review individual properties, asking which exterior repairs are complete and when owners can schedule interior and electrical inspections.",
+    "date": "2026-12-10",
+    "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Unsafe Building Hearings",
+    "jurisdiction": "city",
+    "displayDate": "Dec 10, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "2:20:45",
+    "topicCount": 9,
+    "transcript": true,
+    "chapters": [
+      {
+        "title": "Notice and hearing procedures",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/notice-and-hearing-procedures/",
+        "start": 40
+      },
+      {
+        "title": "Exterior repairs",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/exterior-repairs/",
+        "start": 202
+      },
+      {
+        "title": "Interior inspection",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/interior-inspection/",
+        "start": 406
+      },
+      {
+        "title": "Securing a garage",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/securing-a-garage/",
+        "start": 1229
+      },
+      {
+        "title": "Rehabilitation schedule",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/rehabilitation-schedule/",
+        "start": 2999
+      },
+      {
+        "title": "Interior demolition progress",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/interior-demolition-progress/",
+        "start": 4807
+      },
+      {
+        "title": "Progress inspection requirements",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/progress-inspection-requirements/",
+        "start": 6066
+      },
+      {
+        "title": "Full inspections and titles",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/full-inspections-and-titles/",
+        "start": 7398
+      },
+      {
+        "title": "Time to complete repairs",
+        "path": "indiana/delaware/city/muncie/unsafe-building-hearings/2026-12-10/time-to-complete-repairs/",
+        "start": 8297
+      }
+    ]
+  },
+  {
     "youtubeId": "7CVmVQZgxCk",
     "title": "Muncie Board of Public Works and Safety",
     "summary": "The board reviews city spending, discusses stormwater drainage and hears a request for preventive street maintenance.",
@@ -44,6 +150,49 @@
         "title": "Preventive street maintenance",
         "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-12-09/preventive-street-maintenance/",
         "start": 453
+      }
+    ]
+  },
+  {
+    "youtubeId": "tmppr166yz8",
+    "title": "Muncie Sanitary District",
+    "summary": "The district considers plant improvements under its long-term control plan and discusses using generators at the water pollution control facility to ease peak demand on the electrical grid.",
+    "date": "2026-12-09",
+    "path": "indiana/delaware/city/muncie/sanitary-district/2026-12-09/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Sanitary District",
+    "jurisdiction": "city",
+    "displayDate": "Dec 09, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "16:30",
+    "topicCount": 5,
+    "transcript": true,
+    "chapters": [
+      {
+        "title": "Opening business",
+        "path": "indiana/delaware/city/muncie/sanitary-district/2026-12-09/opening-business/",
+        "start": 24
+      },
+      {
+        "title": "Christmas trash collection",
+        "path": "indiana/delaware/city/muncie/sanitary-district/2026-12-09/christmas-trash-collection/",
+        "start": 181
+      },
+      {
+        "title": "Treatment plant improvements",
+        "path": "indiana/delaware/city/muncie/sanitary-district/2026-12-09/treatment-plant-improvements/",
+        "start": 315
+      },
+      {
+        "title": "Generators and electricity demand",
+        "path": "indiana/delaware/city/muncie/sanitary-district/2026-12-09/generators-and-electricity-demand/",
+        "start": 425
+      },
+      {
+        "title": "Additional board business",
+        "path": "indiana/delaware/city/muncie/sanitary-district/2026-12-09/additional-board-business/",
+        "start": 750
       }
     ]
   },
@@ -232,6 +381,82 @@
         "title": "Adjournment",
         "path": "indiana/delaware/city/muncie/city-council/2026-12-07/adjournment/",
         "start": 12217
+      }
+    ]
+  },
+  {
+    "youtubeId": "ps_ZM-0sZEM",
+    "title": "Muncie Police Merit Commission",
+    "summary": "The commission considers conditional appointments for two Ball State interns pending psychological testing and discusses police promotional testing.",
+    "date": "2026-12-03",
+    "path": "indiana/delaware/city/muncie/police-merit-commission/2026-12-03/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Police Merit Commission",
+    "jurisdiction": "city",
+    "displayDate": "Dec 03, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "06:00",
+    "topicCount": 3,
+    "transcript": true,
+    "chapters": [
+      {
+        "title": "Commission opening",
+        "path": "indiana/delaware/city/muncie/police-merit-commission/2026-12-03/commission-opening/",
+        "start": 3
+      },
+      {
+        "title": "Intern appointments",
+        "path": "indiana/delaware/city/muncie/police-merit-commission/2026-12-03/intern-appointments/",
+        "start": 84
+      },
+      {
+        "title": "Sergeant promotion list",
+        "path": "indiana/delaware/city/muncie/police-merit-commission/2026-12-03/sergeant-promotion-list/",
+        "start": 177
+      }
+    ]
+  },
+  {
+    "youtubeId": "LoixTqkM1KY",
+    "title": "Muncie Board of Public Works and Safety",
+    "summary": "Speakers discuss opioid education, how substance use affects young people and the role of medication-assisted treatment. The board also hears questions about records software.",
+    "date": "2026-12-02",
+    "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-12-02/",
+    "county": "Delaware",
+    "place": "Muncie",
+    "body": "Board of Public Works and Safety",
+    "jurisdiction": "city",
+    "displayDate": "Dec 02, 2026",
+    "location": "Delaware County  /  City of Muncie",
+    "runtime": "25:30",
+    "topicCount": 5,
+    "transcript": true,
+    "chapters": [
+      {
+        "title": "Opening and claims",
+        "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-12-02/opening-and-claims/",
+        "start": 1
+      },
+      {
+        "title": "Opioid grant questions",
+        "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-12-02/opioid-grant-questions/",
+        "start": 98
+      },
+      {
+        "title": "Medication-assisted treatment",
+        "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-12-02/medication-assisted-treatment/",
+        "start": 374
+      },
+      {
+        "title": "Truck lease purchase",
+        "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-12-02/truck-lease-purchase/",
+        "start": 741
+      },
+      {
+        "title": "Public records software",
+        "path": "indiana/delaware/city/muncie/board-of-public-works-and-safety/2026-12-02/public-records-software/",
+        "start": 1029
       }
     ]
   }
